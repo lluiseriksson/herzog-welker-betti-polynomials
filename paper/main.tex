@@ -47,7 +47,7 @@
 \newcommand{\sk}{\operatorname{sk}}
 \newcommand{\red}{\mathrm{red}}
 
-\title{Complete Resolution of the Herzog-Welker Conjecture and Companion Questions on Kodiyalam Betti Polynomials of Powers of Ideals}
+\title{Resolution of the Herzog-Welker Conjecture and Companion Questions on Kodiyalam Betti Polynomials of Powers of Ideals}
 \author{Lluis Eriksson\\
 \small\texttt{editor@airr.science}}
 \date{December 2026}
@@ -57,9 +57,9 @@
 \maketitle
 
 \begin{abstract}
-Let $S$ be either a regular local ring $(S, \mm, K)$ of dimension $n \ge 1$ or a standard graded polynomial ring $S = K[x_1, \dots, x_n]$ over an arbitrary field $K$ with graded maximal ideal $\mm = (x_1, \dots, x_n)$, and let $I \subsetneq S$ be a nonzero proper (graded) ideal of analytic spread $\ell = \ell(I)$. By Kodiyalam's theorem, for each $i \ge 1$ the Betti number $\beta_i(S/I^k)$ agrees with a polynomial $\Pp_i(I)(k)$ for $k \gg 0$ of degree at most $\ell - 1$, with $\deg \Pp_1(I) = \ell - 1$. Setting $\Kp(I) = \max\{i : \deg \Pp_i(I) = \ell - 1\}$ and writing $k_i(I)/(\ell - 1)!$ for the coefficient of $k^{\ell - 1}$ in $\Pp_i(I)(k)$, Herzog and Welker (J.\ Pure Appl.\ Algebra 215 (2011), 589-596, Conjecture~1.4) conjectured that $k_i(I)/k_1(I) \ge \binom{\Kp(I)-1}{i-1}$ for all $1 \le i \le \Kp(I)$, and asked whether the limiting polynomial $P_I(t) = \sum_{i=1}^{\Kp(I)} k_i(I) t^{\apd(I)-i}$ is always real-rooted and whether the sequence $\beta_0(S/I^k), \dots, \beta_{\apd(I)}(S/I^k)$ is always strictly log-concave and strictly unimodal for $k \gg 0$.
+Let $S$ be either a regular local ring $(S, \mm, K)$ of dimension $n \ge 1$ or a standard graded polynomial ring $S = K[x_1, \dots, x_n]$ over an arbitrary field $K$ with graded maximal ideal $\mm = (x_1, \dots, x_n)$, and let $I \subsetneq S$ be a nonzero proper (graded) ideal of analytic spread $\ell = \ell(I)$. By Kodiyalam's theorem, each Betti number $\beta_i(S/I^k)$ ($i \ge 1$) agrees for $k \gg 0$ with a polynomial $\Pp_i(I)(k)$ of degree at most $\ell - 1$, with $\deg \Pp_1(I) = \ell - 1$. Setting $\Kp(I) = \max\{i : \deg \Pp_i(I) = \ell - 1\}$ and writing $k_i(I)/(\ell - 1)!$ for the coefficient of $k^{\ell - 1}$ in $\Pp_i(I)(k)$, Herzog and Welker (J.\ Pure Appl.\ Algebra 215 (2011), 589-596, Conjecture~1.4) conjectured that $k_i(I)/k_1(I) \ge \binom{\Kp(I)-1}{i-1}$ for all $1 \le i \le \Kp(I)$, and asked whether $P_I(t) = \sum_{i=1}^{\Kp(I)} k_i(I) t^{\apd(I)-i}$ is always real-rooted and whether $\beta_0(S/I^k), \dots, \beta_{\apd(I)}(S/I^k)$ is always strictly log-concave and unimodal for $k \gg 0$.
 
-We give a complete, characteristic-free resolution of Conjecture~1.4 and all three companion questions across every ambient dimension $n \ge 1$ and every analytic spread $1 \le \ell \le n$. First, via the associativity formula for multiplicities and depth sensitivity of the Koszul complex on the Rees algebra $R(I)$, we express $k_i(I)$ exactly across the top-dimensional minimal primes of the fiber cone $F(I) = R(I)/\mm R(I)$. From this we establish the sharp positive thresholds: Conjecture~1.4 holds for every nonzero proper ideal when $n \le 2$ or $\ell = 1$, and holds without Cohen-Macaulay hypotheses whenever $F(I)$ is a domain and $\Kp(I) \le 4$ (in particular, for every equigenerated ideal in dimension $n \le 4$); moreover, for every nonzero proper ideal in dimension $n \le 3$, $P_I(t)$ is real-rooted and, whenever $\ell(I) \ge 2$, the Betti sequence of $S/I^k$ is strictly log-concave and strictly unimodal for $k \gg 0$. Second, we disprove Conjecture~1.4 in every ambient dimension $n \ge 3$ and for every analytic spread $2 \le \ell \le n$, including the full-spread $\mm$-primary regime $\ell = n$: for $2 \le \ell \le n - 1$, the monomial family $I_{\ell, m} = (x_1^2, \dots, x_\ell^2, x_1 x_2 z_1, \dots, x_1 x_2 z_m)$ ($m = n - \ell \ge 1$) has exact Betti numbers for all $k \ge 1$ with $k_i(I_{\ell, m}) = \binom{n}{i} - \binom{\ell-1}{i}$, violating Conjecture~1.4 at every $2 \le i \le n$ with $k_n/k_1 = 1/(m+1) \to 0$, and yielding $2\lfloor m/2 \rfloor$ non-real roots for all $m \ge 2$ ($n \ge 4$). For full analytic spread $\ell = n \ge 3$, the $\mm$-primary monomial family $M_n = (x_1^4, \dots, x_n^4) + x_1^2 x_2^2 \mm$ has exact Betti numbers for all $k \ge 1$ with $k_1(M_n) = n + 1$ and $k_i(M_n) = \binom{n}{i} + 2\binom{n-1}{i-1}$ ($2 \le i \le n$), violating Conjecture~1.4 at every $2 \le i \le n$ with $k_n/k_1 = 3/(n+1) \to 0$, and failing real-rootedness for every $n \ge 4$ by an explicit Newton defect identity. Third, using a two-component fiber cone family $L_{m, r}$ ($n = m + 2 \ge 4$, $\ell = 2$), we disprove asymptotic log-concavity in every dimension $n \ge 4$ (minimally at $n = 4, r = 6$) and disprove asymptotic unimodality in every dimension $n \ge 8$ (minimally at $n = 8, r = 15$, yielding strictly bimodal Betti sequences for all $k \gg 0$). All combinatorial inequalities and identities are formally verified in Lean~4.36.0 (\texttt{Init}-only, zero \texttt{sorry}, standard axioms within \{\texttt{propext}, \texttt{Quot.sound}\}), and finite-power Betti tables and complex root loci are independently checked in exact rational and 65-digit arithmetic.
+We give a characteristic-free resolution of Conjecture~1.4 across every admissible pair $(n, \ell)$ and settle all three companion questions negatively. First, via the associativity formula for multiplicities and Koszul depth sensitivity on the Rees algebra $R(I)$, we express $k_i(I)$ across the top-dimensional minimal primes of the fiber cone $F(I) = R(I)/\mm R(I)$. This establishes the sharp positive thresholds: Conjecture~1.4 holds for every nonzero proper ideal when $n \le 2$ or $\ell = 1$, and holds without Cohen-Macaulay hypotheses whenever $F(I)$ is a domain and $\Kp(I) \le 4$ (in particular, for every equigenerated ideal in dimension $n \le 4$); moreover, for every nonzero proper ideal in dimension $n \le 3$, $P_I(t)$ is real-rooted and, when $\ell \ge 2$, the Betti sequence of $S/I^k$ is strictly log-concave and unimodal for $k \gg 0$. Second, we disprove Conjecture~1.4 for every $n \ge 3$ and every $2 \le \ell \le n$: for $2 \le \ell \le n - 1$, the monomial family $I_{\ell, m} = (x_1^2, \dots, x_\ell^2, x_1 x_2 z_1, \dots, x_1 x_2 z_m)$ ($m = n - \ell \ge 1$) has exact Betti numbers for all $k \ge 1$ with $k_i(I_{\ell, m}) = \binom{n}{i} - \binom{\ell-1}{i}$, failing Conjecture~1.4 at every $2 \le i \le n$ with $k_n/k_1 = 1/(m+1)$ and having $2\lfloor m/2 \rfloor$ non-real roots for all $m \ge 2$ ($n \ge 4$). At full spread $\ell = n \ge 3$, the $\mm$-primary monomial family $M_n = (x_1^4, \dots, x_n^4) + x_1^2 x_2^2 \mm$ has exact Betti numbers for all $k \ge 1$ with $k_1(M_n) = n + 1$ and $k_i(M_n) = \binom{n}{i} + 2\binom{n-1}{i-1}$ ($2 \le i \le n$), failing Conjecture~1.4 at every $2 \le i \le n$ with $k_n/k_1 = 3/(n+1)$ and failing real-rootedness for every $n \ge 4$ via an exact negative Newton quantity. Third, a two-component fiber cone family $L_{m, r}$ ($n = m + 2 \ge 4$, $\ell = 2$) disproves asymptotic log-concavity at the minimal dimension $n = 4$ (and every $n \ge 4$, with $\Kp = \apd = n$) and disproves asymptotic unimodality in every dimension $n \ge 8$ (starting at $n = 8, r = 15$). Sixteen universal combinatorial and algebraic inequalities underlying Theorems~\ref{thm:associativity_and_positive} to~\ref{thm:L_m_r} are formalized in pure \texttt{Init}-only Lean~4.36.0 (zero \texttt{sorry}, axioms within \{\texttt{propext}, \texttt{Quot.sound}\}), alongside exact rational and 65-digit computational checks.
 \end{abstract}
 
 \section{Introduction}
@@ -83,31 +83,31 @@ In \cite[Theorem~1.3]{HerzogWelker2011}, they proved that if $F(I)$ is a domain 
 \label{eq:hw_ineq}
 \lim_{k \to \infty} \frac{\beta_i(S/I^k)}{\beta_1(S/I^k)} = \frac{k_i(I)}{k_1(I)} \ge \binom{\Kp(I) - 1}{i - 1} \qquad \text{for all } 1 \le i \le \Kp(I),
 \end{equation}
-with equality if and only if $R(I)_{\mm R(I)}$ is a complete intersection. On the basis of Theorem~1.3 and experimental computations, they posed the following conjecture and three companion questions in \cite{HerzogWelker2011}:
+with simultaneous equality for all $1 \le i \le \Kp(I)$ if and only if $R(I)_{\mm R(I)}$ is a complete intersection. On the basis of Theorem~1.3 and experimental computations, they posed the following conjecture and companion observations in \cite{HerzogWelker2011}:
 \begin{enumerate}
 \item \textbf{Herzog-Welker Conjecture \cite[Conjecture~1.4]{HerzogWelker2011}:} For every proper (graded) ideal $I \subsetneq S$, the binomial lower bound \eqref{eq:hw_ineq} holds for all $1 \le i \le \Kp(I)$.
-\item \textbf{Real-rootedness \cite[Section~1, p.~590]{HerzogWelker2011}:} Observing that \eqref{eq:hw_ineq} follows whenever $P_I(t)$ has only real roots, Herzog and Welker remarked that they knew no ideal $I$ for which $P_I(t)$ fails to be real-rooted.
-\item \textbf{Asymptotic log-concavity and unimodality \cite[Section~3, after Corollary~3.5]{HerzogWelker2011}:} After proving strict log-concavity and strict unimodality of $\beta_0(S/I^k), \dots, \beta_n(S/I^k)$ for $k \gg 0$ in the case of equigenerated $\mm$-primary monomial ideals with linear relations, Herzog and Welker remarked that they knew no ideal $I$ for which the asymptotic Betti sequence $\beta_0(S/I^k), \dots, \beta_{\apd(I)}(S/I^k)$ fails to be strictly log-concave and strictly unimodal for $k \gg 0$.
+\item \textbf{Real-rootedness \cite[Section~1, p.~590]{HerzogWelker2011}:} Citing \cite[Observation~3.4]{BellSkandera2007}, Herzog and Welker stated that \eqref{eq:hw_ineq} would follow whenever $P_I(t)$ has only real roots and remarked that they knew no ideal $I$ for which $P_I(t)$ is not real-rooted. (In fact, Newton's inequalities for real-rooted polynomials imply \eqref{eq:hw_ineq} only under an additional endpoint hypothesis such as $k_{\Kp(I)} \ge k_1(I)$; our minimal counterexample $I_{2,1}$ in Example~\ref{ex:I21_I22} already has the real-rooted polynomial $P_{I_{2,1}}(t) = (t+1)(2t+1)$ while violating \eqref{eq:hw_ineq} with $k_3/k_1 = 1/2 < 1$.)
+\item \textbf{Asymptotic log-concavity and unimodality \cite[Section~3, after Corollary~3.5]{HerzogWelker2011}:} After proving strict log-concavity and strict unimodality of $\beta_0(S/I^k), \dots, \beta_n(S/I^k)$ for $k \gg 0$ in the case of equigenerated $\mm$-primary monomial ideals with linear relations, Herzog and Welker remarked that they knew no ideal $I$ for which the conclusion of Corollary~3.5 fails for $k \gg 0$. Interestingly, their own six-variable monomial ideal in \cite[Example~2.4]{HerzogWelker2011} already yields $\Pp_3(k) = 3k^2 - k + 5$, $\Pp_4(k) = 5$, $\Pp_5(k) = 1$, which violates asymptotic log-concavity at $i = 4$ (since $5^2 < 3k^2 - k + 5$ for $k \ge 3$) via a degree drop $\Kp = 3 < \apd = 5$, while remaining unimodal and real-rooted.
 \end{enumerate}
 
-Subsequent literature verified positive instances of \eqref{eq:hw_ineq} for restricted classes of equigenerated ideals \cite{FaillaTang2018,Failla2019} and investigated characteristic dependence of Kodiyalam polynomials \cite{BologniniMacchiaStrazzantiWelker2022}, while Conjecture~1.4 and all three companion questions remained unresolved.
+Subsequent literature studied Betti polynomials and leading-coefficient bounds for classes of graded ideals such as Borel principal and single-degree ideals \cite{FaillaTang2018}, degrees of Kodiyalam polynomials \cite{Failla2019}, and characteristic dependence of Kodiyalam polynomials \cite{BologniniMacchiaStrazzantiWelker2022}, while Conjecture~1.4, real-rootedness of $P_I(t)$, minimal-dimension failure of asymptotic log-concavity (including failure on the top-degree sequence $(k_1, \dots, k_n)$ itself), and failure of asymptotic unimodality remained unresolved.
 
 \subsection{Overview of Main Results}
 
-Throughout this paper we use the standard integer binomial convention $\binom{a}{b} = 0$ whenever $b < 0$ or $b > a$ (for integers $a \ge 0$ and $b \in \ZZ$). Every theorem below holds over an \emph{arbitrary} field $K$ (any characteristic $\operatorname{char}(K) \ge 0$). Our main results completely settle Conjecture~1.4 and all three companion questions across every ambient dimension $n \ge 1$ and every analytic spread $1 \le \ell \le n$.
+Throughout this paper we use the standard integer binomial convention $\binom{a}{b} = 0$ whenever $b < 0$ or $b > a$ (for integers $a \ge 0$ and $b \in \ZZ$). Every theorem below holds over an \emph{arbitrary} field $K$ (any characteristic $\operatorname{char}(K) \ge 0$). Our main results completely settle Conjecture~1.4 across every admissible pair $(n, \ell)$ and answer all three companion questions negatively, establishing the sharp ambient-dimension thresholds for Conjecture~1.4, real-rootedness, and asymptotic log-concavity.
 
 \begin{enumerate}
 \item \textbf{Structural decomposition and sharp positive thresholds (Theorem~\ref{thm:associativity_and_positive}):} Using the associativity formula for multiplicities \cite[Corollary~4.7.8]{BrunsHerzog1998} and depth sensitivity of the Koszul complex \cite[Theorem~1.6.17]{BrunsHerzog1998}, we prove that
 \[
 k_i(I) = \sum_{P \in \Minh(\mm R(I))} e(R(I)/P) \, \length_{R(I)_P}\!\big(H_{i-1}(\mathbf{x}; R(I)_P)\big),
 \]
-and $\Kp(I) = \max_{P \in \Minh(\mm R(I))} (n + 1 - \depth R(I)_P) \in \{\ell(I), \dots, n\}$, where $\Minh(\mm R(I))$ is the set of minimal primes of $\mm R(I)$ of maximal quotient dimension $\ell(I)$. From this we deduce the exact positive boundaries:
+and $\Kp(I) = \max_{P \in \Minh(\mm R(I))} (n + 1 - \depth R(I)_P) \in \{\ell(I), \dots, n\}$, where $\Minh(\mm R(I))$ is the set of minimal primes of $\mm R(I)$ of maximal quotient dimension $\ell(I)$. From this we deduce:
 \begin{itemize}
 \item Conjecture~1.4 holds for \emph{every} nonzero proper ideal $I \subsetneq S$ whenever $n \le 2$ or $\ell(I) = 1$.
 \item Whenever $F(I)$ is a domain (in particular, for every equigenerated graded ideal) and $\Kp(I) \le 4$ (hence for every such ideal in dimension $n \le 4$), Conjecture~1.4 holds unconditionally, removing the Cohen-Macaulay assumption of \cite[Theorem~1.3]{HerzogWelker2011}.
-\item For \emph{every} nonzero proper ideal $I \subsetneq S$ in dimension $n \le 3$, the limiting polynomial $P_I(t)$ is real-rooted, and if $\ell(I) \ge 2$ then the Betti sequence $\beta_0(S/I^k), \dots, \beta_{\apd(I)}(S/I^k)$ is strictly log-concave and strictly unimodal for all $k \gg 0$.
+\item For \emph{every} nonzero proper ideal $I \subsetneq S$ in dimension $n \le 3$, the limiting polynomial $P_I(t)$ is real-rooted. Moreover, when $\ell(I) \ge 2$ the Betti sequence $\beta_0(S/I^k), \dots, \beta_{\apd(I)}(S/I^k)$ is strictly log-concave and unimodal for all $k \gg 0$ (and when $\ell(I) = 1$, $I$ is principal with Betti sequence $(1, 1)$, which is unimodal and vacuously log-concave).
 \end{itemize}
-\item \textbf{Universal disproof for all $n \ge 3$ and $2 \le \ell \le n - 1$, plus non-real-rootedness for all $n \ge 4$ (Theorem~\ref{thm:I_ell_m}):} For every pair of integers $\ell \ge 2$ and $m \ge 1$ ($n = \ell + m \ge 3$), the monomial ideal
+\item \textbf{Universal disproof for all $n \ge 3$ and $2 \le \ell \le n - 1$, plus non-real-rootedness for $n \ge 4$ and $2 \le \ell \le n - 2$ (Theorem~\ref{thm:I_ell_m}):} For every pair of integers $\ell \ge 2$ and $m \ge 1$ ($n = \ell + m \ge 3$), the monomial ideal
 \[
 I_{\ell, m} = \big(x_1^2, \dots, x_\ell^2, \; x_1 x_2 z_1, \dots, x_1 x_2 z_m\big) \subset K[x_1, \dots, x_\ell, z_1, \dots, z_m]
 \]
@@ -115,7 +115,7 @@ has $\ell(I_{\ell, m}) = \ell$, $\Kp(I_{\ell, m}) = \apd(I_{\ell, m}) = n$, and 
 \[
 \beta_i(S / I_{\ell, m}^k) = \binom{k + \ell - 1}{\ell - i}\binom{k - 2 + i}{i - 1} + \binom{k + \ell - 2}{\ell - 1}\!\left[\binom{n}{i} - \binom{\ell}{i}\right].
 \]
-Hence $k_i(I_{\ell, m}) = \binom{n}{i} - \binom{\ell - 1}{i}$, which strictly violates \eqref{eq:hw_ineq} at \emph{every} homological degree $2 \le i \le n$, with $k_n(I_{\ell, m})/k_1(I_{\ell, m}) = 1/(m+1) \to 0$ as $m \to \infty$. Moreover, $P_{I_{\ell, m}}(t) = (1+t)^{\ell-1}((1+t)^{m+1} - t^{m+1})$ has exact roots $t = -1$ (multiplicity $\ell - 1$) and $t_r = -\frac{1}{2} - \frac{\sqrt{-1}}{2}\cot(\frac{\pi r}{m+1})$ ($1 \le r \le m$), giving $2\lfloor m/2 \rfloor \ge 2$ non-real roots for every $m \ge 2$ ($n \ge 4$).
+Hence $k_i(I_{\ell, m}) = \binom{n}{i} - \binom{\ell - 1}{i}$, which strictly violates \eqref{eq:hw_ineq} at \emph{every} homological degree $2 \le i \le n$, with $k_n(I_{\ell, m})/k_1(I_{\ell, m}) = 1/(m+1) \to 0$ as $m \to \infty$. Moreover, $P_{I_{\ell, m}}(t) = (1+t)^{\ell-1}((1+t)^{m+1} - t^{m+1})$ has exact roots $t = -1$ (multiplicity $\ell - 1$) and $t_r = -\frac{1}{2} - \frac{\sqrt{-1}}{2}\cot(\frac{\pi r}{m+1})$ ($1 \le r \le m$), giving $2\lfloor m/2 \rfloor \ge 2$ non-real roots for every $m \ge 2$ (all $n \ge 4$ and $2 \le \ell \le n - 2$).
 \item \textbf{Universal disproof at full analytic spread $\ell = n \ge 3$, $\mm$-primary ideals (Theorem~\ref{thm:M_n}):} For every integer $n \ge 3$, the $\mm$-primary monomial ideal
 \[
 M_n = \big(x_1^4, \dots, x_n^4\big) + x_1^2 x_2^2 \mm \subset K[x_1, \dots, x_n]
@@ -124,7 +124,7 @@ has $\ell(M_n) = \Kp(M_n) = \apd(M_n) = n$ and every localization $R(M_n)_P$ at 
 \[
 \beta_i(S / M_n^k) = \binom{k + n - 1}{n - i}\binom{k - 2 + i}{i - 1} + \binom{k + n - 2}{n - 1} c_i(n),
 \]
-where $c_1(n) = n$ and $c_i(n) = \binom{n+1}{i} - \binom{n-1}{i-2}$ ($2 \le i \le n$). Consequently, $k_1(M_n) = n + 1$ and $k_i(M_n) = \binom{n}{i} + 2\binom{n-1}{i-1}$ ($2 \le i \le n$), strictly violating \eqref{eq:hw_ineq} at \emph{every} $2 \le i \le n$, with $k_n(M_n)/k_1(M_n) = 3/(n+1) \to 0$. Furthermore, for every $n \ge 4$, $P_{M_n}(t) = (1+t) Q_n(t)$ fails Newton's real-rootedness inequality by an exact positive defect, proving that $P_{M_n}(t)$ has non-real roots even for $\mm$-primary ideals in every dimension $n \ge 4$.
+where $c_1(n) = n$ and $c_i(n) = \binom{n+1}{i} - \binom{n-1}{i-2}$ ($2 \le i \le n$). Consequently, $k_1(M_n) = n + 1$ and $k_i(M_n) = \binom{n}{i} + 2\binom{n-1}{i-1}$ ($2 \le i \le n$), strictly violating \eqref{eq:hw_ineq} at \emph{every} $2 \le i \le n$, with $k_n(M_n)/k_1(M_n) = 3/(n+1) \to 0$. Furthermore, for every $n \ge 4$, $P_{M_n}(t) = (1+t) Q_n(t)$ has a strictly negative Newton quantity $(n-3)a_1^2 - 2(n-2)a_0 a_2 < 0$, proving that $P_{M_n}(t)$ has non-real roots even for $\mm$-primary ideals in every dimension $n \ge 4$.
 \item \textbf{Disproof of asymptotic log-concavity ($n \ge 4$) and asymptotic unimodality ($n \ge 8$) (Theorem~\ref{thm:L_m_r}):} For every $m \ge 2$ ($n = m + 2 \ge 4$) and $r \ge 1$, the $(m+4)$-generator monomial ideal
 \[
 L_{m, r} = \big(x^{4r+4}, \; x^{4r} y^4, \; x^{4r-2} y^8, \; y^{8r+4}, \; x^{4r+2} y^2 z_1, \; \dots, \; x^{4r+2} y^2 z_m\big) \subset K[x, y, z_1, \dots, z_m]
@@ -133,27 +133,27 @@ has $\ell(L_{m, r}) = 2$, $\Kp(L_{m, r}) = \apd(L_{m, r}) = n$, and exact leadin
 \[
 k_1(L_{m, r}) = m + 1 + 2r, \qquad k_2(L_{m, r}) = \binom{n}{2} + 2r, \qquad k_i(L_{m, r}) = \binom{n}{i} \quad (3 \le i \le n).
 \]
-For every $n \ge 4$ and $2r > \binom{n}{3}^2 / \binom{n}{4} - \binom{n}{2}$ (minimally $n = 4, r = 6$, giving $(k_1, k_2, k_3, k_4) = (15, 18, 4, 1)$ with $k_3^2 = 16 < 18 = k_2 k_4$), the Betti sequence $\beta_0(S/L_{m, r}^k), \dots, \beta_n(S/L_{m, r}^k)$ fails log-concavity for all $k \gg 0$. For every $n \ge 8$ and $2r > \binom{n}{3} - \binom{n}{2}$ (minimally $n = 8, r = 15$, giving $(k_1, \dots, k_8) = (37, 58, 56, 70, 56, 28, 8, 1)$ with $k_2 > k_3 < k_4$), the Betti sequence is strictly bimodal (non-unimodal) for all $k \gg 0$.
+For every $n \ge 4$ and $2r > \binom{n}{3}^2 / \binom{n}{4} - \binom{n}{2}$ (at the minimal dimension $n = 4$ with $r = 6$, giving $(k_1, k_2, k_3, k_4) = (15, 18, 4, 1)$ and $k_3^2 = 16 < 18 = k_2 k_4$), the Betti sequence $\beta_0(S/L_{m, r}^k), \dots, \beta_n(S/L_{m, r}^k)$ fails log-concavity for all $k \gg 0$ with maximal top-degree persistence $\Kp = \apd = n$. For every $n \ge 8$ and $2r > \binom{n}{3} - \binom{n}{2}$ (e.g., $n = 8, r = 15$, giving $(k_1, \dots, k_8) = (37, 58, 56, 70, 56, 28, 8, 1)$ with $k_2 > k_3 < k_4$), the Betti sequence is eventually non-unimodal for all $k \gg 0$.
 \end{enumerate}
 
-Table~\ref{tab:landscape} summarizes the complete resolution across all ambient dimensions and properties.
+Table~\ref{tab:landscape} summarizes our proved positive and negative coverage across ambient dimensions and analytic spreads.
 
 \begin{table}[htbp]
 \centering
-\caption{Complete resolution landscape of Herzog-Welker Conjecture~1.4 and companion questions across ambient dimension $n = \dim S$ and analytic spread $\ell = \ell(I)$.}
+\caption{Summary of proved positive regimes and explicit counterexample families for Herzog-Welker Conjecture~1.4 and its three companion questions across ambient dimension $n = \dim S$ and analytic spread $\ell = \ell(I)$.}
 \label{tab:landscape}
 \footnotesize
-\setlength{\tabcolsep}{4.5pt}
-\begin{tabular}{@{} >{\raggedright\arraybackslash}p{3.6cm} >{\raggedright\arraybackslash}p{3.8cm} >{\raggedright\arraybackslash}p{2.9cm} >{\raggedright\arraybackslash}p{4.6cm} @{}}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{} >{\raggedright\arraybackslash}p{3.5cm} >{\raggedright\arraybackslash}p{3.8cm} >{\raggedright\arraybackslash}p{3.1cm} >{\raggedright\arraybackslash}p{4.5cm} @{}}
 \toprule
-Property / Question & Positive regime (proved) & Minimal failure & General failure family \\
+Property / Question & Positive regime (proved) & Explicit failure witness & Failure family proved here \\
 \midrule
-Conjecture~1.4, arbitrary $I$ & All $n \le 2$; all $\ell = 1$ & $n = 3, \ell = 2$ ($I_{2,1}$) & All $n \ge 3$, $2 \le \ell \le n-1$ ($I_{\ell, n-\ell}$) \\
-Conjecture~1.4, full spread $\ell = n$ & $n \le 2$; or $F(I)$ domain \cite{HerzogWelker2011} & $n = 3, \ell = 3$ ($M_3$) & All $n \ge 3$, $\ell = n$ ($M_n$, $\mm$-primary) \\
-Conjecture~1.4, $F(I)$ domain & All $\Kp(I) \le 4$ (all $n \le 4$); or $R(I)_{\mm R(I)}$ CM & None for $\Kp \le 4$ & Holds for all $\Kp \le 4$ (Thm.~\ref{thm:associativity_and_positive}(c)) \\
-Real-rootedness of $P_I(t)$ & All $n \le 3$ (all $I$) & $n = 4$ ($I_{2,2}, M_4$) & All $n \ge 4$, $\ell \in [2, n-2] \cup \{n\}$ \\
-Asymptotic log-concavity & All $n \le 3$ ($\ell \ge 2$) & $n = 4, \ell = 2$ ($L_{2,6}$) & All $n \ge 4$, $\ell = 2$ ($L_{n-2, r}$) \\
-Asymptotic unimodality & All $n \le 3$ ($\ell \ge 2$) & $n = 8, \ell = 2$ ($L_{6,15}$) & All $n \ge 8$, $\ell = 2$ ($L_{n-2, r}$) \\
+Conjecture~1.4, arbitrary $I$ & All $n \le 2$; all $\ell = 1$ & $n = 3, \ell = 2$ ($I_{2,1}$, min.\ $n$) & All $n \ge 3$, $2 \le \ell \le n-1$ ($I_{\ell, n-\ell}$) \\
+Conjecture~1.4, full spread $\ell = n$ & $n \le 2$; or $F(I)$ domain \cite{HerzogWelker2011} & $n = 3, \ell = 3$ ($M_3$, min.\ $n$) & All $n \ge 3$, $\ell = n$ ($M_n$, $\mm$-primary) \\
+Conjecture~1.4, $F(I)$ domain & All $\Kp(I) \le 4$ (all $n \le 4$); or $R(I)_{\mm R(I)}$ CM & None for $\Kp \le 4$ & Not covered by Thm.~\ref{thm:associativity_and_positive}(c) for $\Kp \ge 5$ \\
+Real-rootedness of $P_I(t)$ & All $n \le 3$ (all $I$) & $n = 4$ ($I_{2,2}, M_4$, min.\ $n$) & All $n \ge 4$, $\ell \in \{2, \dots, n-2\} \cup \{n\}$ \\
+Asymptotic log-concavity & All $n \le 3$ ($\ell \ge 2$) & $n = 4, \ell = 2$ ($L_{2,6}$, min.\ $n$) & All $n \ge 4$, $\ell = 2$ ($L_{n-2, r}$; also $n=6$ in \cite[Ex.~2.4]{HerzogWelker2011}) \\
+Asymptotic unimodality & All $n \le 3$ (all $I$) & $n = 8, \ell = 2$ ($L_{6,15}$) & All $n \ge 8$, $\ell = 2$ ($L_{n-2, r}$) \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -161,7 +161,7 @@ Asymptotic unimodality & All $n \le 3$ ($\ell \ge 2$) & $n = 8, \ell = 2$ ($L_{6
 \section{Associativity Formula, Depth Sensitivity, and Sharp Positive Thresholds}
 \label{sec:associativity}
 
-In this section we prove Theorem~\ref{thm:associativity_and_positive}, establishing the exact local-to-global formula for $k_i(I)$ and deriving the sharp low-dimension and domain-fiber-cone positive regimes.
+In this section we prove Theorem~\ref{thm:associativity_and_positive}, establishing the exact local-to-global formula for $k_i(I)$ and deriving the low-dimension and domain-fiber-cone positive regimes.
 
 \begin{theorem}
 \label{thm:associativity_and_positive}
@@ -178,7 +178,7 @@ k_i(I) = \sum_{P \in \Minh(\mm R(I))} e(R(I)/P) \, \length_{T_P}\!\big(H_{i-1}(\
 \end{equation}
 \item[(b)] Herzog-Welker Conjecture~1.4 holds unconditionally whenever $n \le 2$ or $\ell(I) = 1$.
 \item[(c)] If $F(I) = R(I)/\mm R(I)$ is a domain (in particular, if $I \subset K[x_1, \dots, x_n]$ is generated by homogeneous forms of the same degree) and $\Kp(I) \le 4$ (in particular, if $n \le 4$), then Conjecture~1.4 holds unconditionally, without assuming $R(I)_{\mm R(I)}$ is Cohen-Macaulay.
-\item[(d)] Whenever $n \le 3$, the limiting polynomial $P_I(t)$ is real-rooted. If in addition $\ell(I) \ge 2$, then the sequence $\beta_0(S/I^k), \dots, \beta_{\apd(I)}(S/I^k)$ is strictly log-concave and strictly unimodal for all $k \gg 0$.
+\item[(d)] Whenever $n \le 3$, the limiting polynomial $P_I(t)$ is real-rooted, and the Betti sequence $\beta_0(S/I^k)$, $\dots$, $\beta_{\apd(I)}(S/I^k)$ is unimodal for all $k \gg 0$. If in addition $\ell(I) \ge 2$, then this Betti sequence is strictly log-concave for all $k \gg 0$.
 \end{enumerate}
 \end{theorem}
 
@@ -194,14 +194,14 @@ so $\Kp_P = n + 1 - \depth(T_P)$. Since $T_P$ is a local domain of dimension $n 
 For each $i \ge 1$, $\beta_i(S/I^k) = \dim_K H_{i-1}(\mathbf{x}; I^k)$ for all $k \ge 1$, so $\Pp_i(I)$ is the Hilbert polynomial of the finitely generated graded $F(I)$-module $M_i := H_{i-1}(\mathbf{x}; R(I))$ \cite[Proposition~2.2]{HerzogWelker2011}. For any $P \in \Minh(\mm R(I))$ with image $\overline{P} = P/\mm R(I) \in \Minh(F(I))$, localization is exact and commutes with Koszul homology, giving $(M_i)_{\overline{P}} \cong H_{i-1}(\mathbf{x}; T_P)$ with identical lengths over $F(I)_{\overline{P}}$ and $T_P$. By the associativity formula for multiplicities \cite[Corollary~4.7.8]{BrunsHerzog1998} applied to $M_i$ over the standard graded $K$-algebra $F(I)$ of dimension $\ell$: if $\dim M_i = \ell$ then $k_i(I) = e(M_i)$ equals the right-hand side of \eqref{eq:assoc_ki}; if $\dim M_i < \ell$ then $(M_i)_{\overline{P}} = 0$ for all $\overline{P} \in \Minh(F(I))$ and both sides of \eqref{eq:assoc_ki} vanish. Finally, by rigidity of Koszul homology \cite[Exercise~1.6.31]{BrunsHerzog1998}, $H_{i-1}(\mathbf{x}; T_P) \ne 0$ if and only if $1 \le i \le \Kp_P$. Since $e(R(I)/P) \ge 1$ for every $P \in \Minh(\mm R(I))$, we have $k_i(I) > 0$ if and only if $1 \le i \le \max_P \Kp_P$, establishing $\Kp(I) = \max_{P \in \Minh(\mm R(I))} \Kp_P$.
 
 \medskip
-\noindent\textbf{(b)} If $\ell(I) = 1$, then $I$ is a principal ideal: passing to the faithfully flat extension $S(u)$ (or $S \otimes_K K(u)$) preserves $\ell(I)$ and principalness while making the residue field infinite, so $I$ admits a principal reduction $(f) \subseteq I$; since $S$ is a unique factorization domain (UFD), every principal ideal is integrally closed, forcing $I = (f)$. Hence $\beta_1(S/I^k) = 1$, $\beta_i(S/I^k) = 0$ for $i \ge 2$, $\Kp(I) = 1$, and $k_1/k_1 = 1 = \binom{0}{0}$. If $n = 2$ and $\ell(I) \ge 2$, then $\ell(I) = 2 = n$, so $\Kp(I) = 2$ by (a). By \cite[Remark~2.5]{HerzogWelker2011}, $k_1(I) - k_2(I) = 0$, whence $k_2(I)/k_1(I) = 1 = \binom{1}{1}$.
+\noindent\textbf{(b)} If $\ell(I) = 1$, then $I$ is a principal ideal: in the graded polynomial case, first localize at $\mm$, which preserves both $\ell(I)$ and the minimal number of generators $\mu(I)$ for homogeneous ideals. Over the regular local ring $S_\mm$, passing to the faithfully flat extension $S_\mm(u) = S_\mm[u]_{\mm S_\mm[u]}$ preserves $\ell(I)$ and $\mu(I)$ while making the residue field infinite, so $I S_\mm(u)$ admits a principal reduction $(f) \subseteq I S_\mm(u)$. Since $S_\mm(u)$ is a regular local ring (hence a unique factorization domain, UFD), every principal ideal is integrally closed, forcing $I S_\mm(u) = (f)$, so $\mu(I) = 1$ and $I$ is principal. Hence $\beta_1(S/I^k) = 1$, $\beta_i(S/I^k) = 0$ for $i \ge 2$, $\Kp(I) = 1$, and $k_1/k_1 = 1 = \binom{0}{0}$. If $n = 2$ and $\ell(I) \ge 2$, then $\ell(I) = 2 = n$, so $\Kp(I) = 2$ by (a). By \cite[Remark~2.5]{HerzogWelker2011}, $k_1(I) - k_2(I) = 0$, whence $k_2(I)/k_1(I) = 1 = \binom{1}{1}$.
 
 \medskip
 \noindent\textbf{(c)} Assume $F(I)$ is a domain. Then $P := \mm R(I)$ is the unique minimal prime of $\mm R(I)$, so $T := R(I)_P$ has maximal ideal $\mm T$ and residue field $W := T/\mm T = \Frac(F(I))$, with $\length_T(H_0(\mathbf{x}; T)) = 1$. By \eqref{eq:assoc_ki},
 \[
 \frac{k_i(I)}{k_1(I)} = \dim_W H_{i-1}(\mathbf{x}; T) \qquad \text{for all } 1 \le i \le \Kp(I).
 \]
-Choose minimal generators $I = (f_1, \dots, f_\mu)$ and let $\varphi : A := S[y_1, \dots, y_\mu] \twoheadrightarrow R(I)$ be the $S$-algebra surjection $y_j \mapsto f_j t$, with kernel $J$ and prime preimage $\widetilde{P} := \varphi^{-1}(P) = \mm A + J$. Note that $A$ is a regular ring, so $B := A_{\widetilde{P}}$ is a regular local ring. Write $L := \ker(K[y_1, \dots, y_\mu] \twoheadrightarrow F(I))$, which is a prime ideal of height $c := \mu - \ell$ in the polynomial ring $K[y_1, \dots, y_\mu]$. The localization $K[y_1, \dots, y_\mu]_L$ is a regular local ring of dimension $c$, so $L K[y_1, \dots, y_\mu]_L$ is generated by $c$ elements $g_1, \dots, g_c \in L$. Since $L \subseteq J + \mm A$, each $g_r$ admits a lift $\tilde{g}_r \in J$ with $\tilde{g}_r \equiv g_r \pmod{\mm A}$. In the regular local ring $B$, the maximal ideal $\widetilde{P} B = \mm B + J B$ is generated by the $n + c$ elements $x_1, \dots, x_n, \tilde{g}_1, \dots, \tilde{g}_c$. Since $\dim B = \height(\widetilde{P}) = (n + \mu) - \ell = n + c$, these $n + c$ elements form a regular system of parameters of $B$. Therefore $\overline{B} := B / (\tilde{g}_1, \dots, \tilde{g}_c) B$ is a regular local ring of dimension $n$ whose maximal ideal is generated by the regular system of parameters $\mathbf{x} = (x_1, \dots, x_n)$ and whose residue field is $W$. Because $\tilde{g}_1, \dots, \tilde{g}_c \in J B$, the surjection $B \twoheadrightarrow T$ factors as $\overline{B} \twoheadrightarrow T = \overline{B}/\overline{H}$ for a prime ideal $\overline{H} \subset \overline{B}$.
+Choose minimal generators $I = (f_1, \dots, f_\mu)$ and let $\varphi : A := S[y_1, \dots, y_\mu] \twoheadrightarrow R(I)$ be the $S$-algebra surjection $y_j \mapsto f_j t$, with kernel $J$ and prime preimage $\widetilde{P} := \varphi^{-1}(P) = \mm A + J$. Note that $A$ is a regular ring, so $B := A_{\widetilde{P}}$ is a regular local ring. Modulo $\mm A$, we have $A / \mm A \cong K[y_1, \dots, y_\mu]$ and $F(I) \cong (A/\mm A)/L$, where $L := (J + \mm A)/\mm A$ is a prime ideal of height $c := \mu - \ell$ in $A/\mm A$. The localization $(A/\mm A)_L$ is a regular local ring of dimension $c$, so $L (A/\mm A)_L$ is generated by $c$ elements $\overline{g}_1, \dots, \overline{g}_c \in L$. Since $L = (J + \mm A)/\mm A$, each $\overline{g}_r$ lifts to an element $\tilde{g}_r \in J$. In the regular local ring $B$, the maximal ideal $\widetilde{P} B = \mm B + J B$ is generated by the $n + c$ elements $x_1, \dots, x_n, \tilde{g}_1, \dots, \tilde{g}_c$. Since $\dim B = \height(\widetilde{P}) = (n + \mu) - \ell = n + c$, these $n + c$ elements form a regular system of parameters of $B$. Therefore $\overline{B} := B / (\tilde{g}_1, \dots, \tilde{g}_c) B$ is a regular local ring of dimension $n$ whose maximal ideal is generated by the regular system of parameters $\mathbf{x} = (x_1, \dots, x_n)$ and whose residue field is $W$. Because $\tilde{g}_1, \dots, \tilde{g}_c \in J B$, the surjection $B \twoheadrightarrow T$ factors as $\overline{B} \twoheadrightarrow T = \overline{B}/\overline{H}$ for a prime ideal $\overline{H} \subset \overline{B}$.
 
 Since $K_\bullet(\mathbf{x}; \overline{B})$ is the minimal free $\overline{B}$-resolution of $W$, we have $H_{i-1}(\mathbf{x}; T) \cong \Tor_{i-1}^{\overline{B}}(W, T)$, so $b_j := k_{j+1}(I)/k_1(I) = \beta_j^{\overline{B}}(T)$ for $0 \le j \le p := \Kp(I) - 1 = \pd_{\overline{B}}(T)$. Since $T$ is a torsion $\overline{B}$-module when $p \ge 1$, the alternating sum of Betti numbers vanishes: $\sum_{j=0}^p (-1)^j b_j = 0$, with $b_0 = 1$ and $b_p \ge 1$. We inspect all $p \le 3$:
 \begin{itemize}
@@ -213,25 +213,25 @@ Since $K_\bullet(\mathbf{x}; \overline{B})$ is the minimal free $\overline{B}$-r
 Thus $b_j \ge \binom{p}{j}$ for all $0 \le j \le p \le 3$, proving Conjecture~1.4 for all $\Kp(I) \le 4$.
 
 \medskip
-\noindent\textbf{(d)} Suppose $n \le 3$, so $\Kp(I) \le 3$. If $\Kp(I) = 1$, then $P_I(t) = k_1 t^{\apd(I)-1}$ has only the real root $0$. If $\Kp(I) = 2$, then $k_1 = k_2$ by \cite[Remark~2.5]{HerzogWelker2011}, so $P_I(t) = k_1 t^{\apd(I)-2}(t+1)$ has only real roots $0$ and $-1$. If $\Kp(I) = 3$, then $k_1 - k_2 + k_3 = 0$, so
+\noindent\textbf{(d)} Suppose $n \le 3$, so $\Kp(I) \le 3$. If $\Kp(I) = 1$, then $P_I(t) = k_1 t^{\apd(I)-1}$ is a monomial (a nonzero constant when $\apd(I) = 1$, or having only the real root $0$ when $\apd(I) \ge 2$). If $\Kp(I) = 2$, then $k_1 = k_2$ by \cite[Remark~2.5]{HerzogWelker2011}, so $P_I(t) = k_1 t^{\apd(I)-2}(t+1)$ has only real roots ($-1$, and also $0$ when $\apd(I) \ge 3$). If $\Kp(I) = 3$, then $\apd(I) = 3$ and $k_1 - k_2 + k_3 = 0$, so
 \[
 P_I(t) = k_1 t^2 + (k_1 + k_3) t + k_3 = (t + 1)(k_1 t + k_3),
 \]
 whose roots $-1$ and $-k_3/k_1$ are both real (with nonnegative discriminant $(k_1+k_3)^2 - 4 k_1 k_3 = (k_1 - k_3)^2 \ge 0$).
 
-Assume further that $\ell(I) \ge 2$, so $\beta_1(S/I^k) \to \infty$ as $k \to \infty$, while $\beta_0(S/I^k) = 1$ and $\sum_{i=0}^{\apd(I)} (-1)^i \beta_i(S/I^k) = 0$.
+For unimodality and log-concavity, if $\ell(I) = 1$ then $I$ is principal by (b), so $\apd(I) = 1$ and the Betti sequence is $(1, 1)$ for all $k \ge 1$ (unimodal and vacuously log-concave). Assume now that $\ell(I) \ge 2$, so $\beta_1(S/I^k) \to \infty$ as $k \to \infty$, while $\beta_0(S/I^k) = 1$ and $\sum_{i=0}^{\apd(I)} (-1)^i \beta_i(S/I^k) = 0$.
 \begin{itemize}
-\item If $\apd(I) = 2$, then $\beta_2(S/I^k) = \beta_1(S/I^k) - 1$, so for $k \gg 0$ we have $\beta_1 \ge 2$ and $\beta_1^2 > \beta_1 - 1 = \beta_0 \beta_2$ (strictly log-concave and strictly unimodal).
+\item If $\apd(I) = 2$, then $\beta_2(S/I^k) = \beta_1(S/I^k) - 1$, so for $k \gg 0$ we have $\beta_1 \ge 2$, $\beta_1^2 > \beta_1 - 1 = \beta_0 \beta_2$, and $1 < \beta_1 > \beta_2$ (strictly log-concave and unimodal).
 \item If $\apd(I) = 3$, write $b_i = \beta_i(S/I^k)$ for $k \gg 0$; then $b_1 \ge 2$, $b_3 \ge 1$, and $b_2 = b_1 + b_3 - 1$. At $i = 1$, since $\deg \Pp_1 = \ell - 1 \ge 1$ and $\deg \Pp_3 \le \deg \Pp_1$, we have $b_1^2 = \Theta(k^{2\ell - 2})$ while $b_0 b_2 = b_1 + b_3 - 1 = O(k^{\ell - 1})$, so $b_1^2 > b_0 b_2$ for $k \gg 0$. At $i = 2$,
 \[
 b_2^2 - b_1 b_3 = (b_1 + b_3 - 1)^2 - b_1 b_3 = (b_1 - 2)^2 + (b_3 - 1)^2 + (b_1 - 2)(b_3 - 1) + 3(b_1 - 2) + 2(b_3 - 1) + 2 > 0.
 \]
-Hence $(1, b_1, b_2, b_3)$ is strictly log-concave and strictly unimodal (peaking at $b_2 > \max(b_1, b_3)$) for all $k \gg 0$. \qedhere
+Moreover, $b_2 - b_1 = b_3 - 1 \ge 0$ and $b_2 - b_3 = b_1 - 1 \ge 1$, so $1 < b_1 \le b_2 > b_3$. Hence $(1, b_1, b_2, b_3)$ is strictly log-concave and unimodal for all $k \gg 0$. \qedhere
 \end{itemize}
 \end{proof}
 
 \begin{remark}
-Theorem~\ref{thm:associativity_and_positive}(a) pinpoints the exact algebraic obstructions behind the failure of Conjecture~1.4 when the hypotheses of \cite[Theorem~1.3]{HerzogWelker2011} are dropped: (i) \emph{non-reduced fiber cone inflation}, where $\length_{T_P}(T_P/\mm T_P) > 1$ inflates $k_1(I)$ relative to higher $k_i(I)$ even when $\Minh(\mm R(I)) = \{P\}$ is a singleton; and (ii) \emph{multi-component depth disparity}, where $\Minh(\mm R(I))$ contains components $P_1, P_2$ with $\Kp_{P_1} > \Kp_{P_2}$, so $P_2$ contributes positively to $k_1, \dots, k_{\Kp_{P_2}}$ and zero to $k_i$ for $i > \Kp_{P_2}$. In Sections~\ref{sec:I_ell_m} and~\ref{sec:M_n} we exploit obstruction~(i) to disprove Conjecture~1.4 and real-rootedness across all $n \ge 3$ and $2 \le \ell \le n$, and in Section~\ref{sec:L_m_r} we combine obstructions~(i) and~(ii) to disprove asymptotic log-concavity and unimodality.
+Theorem~\ref{thm:associativity_and_positive}(a) highlights two concrete algebraic mechanisms exploited by our counterexamples when the hypotheses of \cite[Theorem~1.3]{HerzogWelker2011} are dropped: (i) \emph{non-reduced fiber cone inflation}, where $\length_{T_P}(T_P/\mm T_P) > 1$ can inflate $k_1(I)$ relative to higher $k_i(I)$ even when $\Minh(\mm R(I)) = \{P\}$ is a singleton (though non-reducedness alone does not force failure, for instance in dimension $n = 2$ where $k_1 = k_2$ always holds); and (ii) \emph{multi-component depth disparity}, where $\Minh(\mm R(I))$ contains components $P_1, P_2$ with $\Kp_{P_1} > \Kp_{P_2}$, so $P_2$ contributes positively to $k_1, \dots, k_{\Kp_{P_2}}$ and zero to $k_i$ for $i > \Kp_{P_2}$. In Sections~\ref{sec:I_ell_m} and~\ref{sec:M_n} we use mechanism~(i) to disprove Conjecture~1.4 for all $n \ge 3$ and $2 \le \ell \le n$ and to disprove real-rootedness for all $n \ge 4$ with $\ell \in \{2, \dots, n-2\} \cup \{n\}$; in Section~\ref{sec:L_m_r} we combine mechanisms~(i) and~(ii) to disprove asymptotic log-concavity for all $n \ge 4$ ($\ell = 2$) and asymptotic unimodality for all $n \ge 8$ ($\ell = 2$).
 \end{remark}
 
 \section{Universal Disproof for \texorpdfstring{$2 \le \ell \le n - 1$}{2 <= l <= n - 1} and Exact Non-Real Root Loci}
@@ -301,7 +301,7 @@ Now take the long exact sequence in $\Tor_\bullet^S(-, K)$ associated to \eqref{
 \[
 \beta_i(S / I_{\ell, m}^k) = \beta_{i-1}(I_{\ell, m}^k) = \beta_{i-1}(A^k S) + \binom{k + \ell - 2}{\ell - 1} \beta_{i-1}\!\big((S_x / J_0) \otimes_K \nn\big).
 \]
-Since $A = (x_1^2, \dots, x_\ell^2)$ is generated by a regular sequence of length $\ell$, the Eagon-Northcott complex (see \cite[Example~3.4]{HerzogWelker2011}) gives $\beta_{i-1}(A^k S) = \beta_i(S_x / A^k) = \binom{k + \ell - 1}{\ell - i}\binom{k - 2 + i}{i - 1}$ for $1 \le i \le \ell$ and $0$ for $i > \ell$. By the K\"unneth formula, $S_x / J_0$ is a complete intersection of length $\ell$ with Betti numbers $\beta_r(S_x / J_0) = \binom{\ell}{r}$ and generating polynomial $(1 + s)^\ell$, while $\nn = (z_1, \dots, z_m)$ has Betti numbers $\beta_r(\nn) = \beta_{r+1}(S_z / \nn) = \binom{m}{r + 1}$ and generating polynomial $((1 + s)^m - 1)/s$. Multiplying gives
+Since $A = (x_1^2, \dots, x_\ell^2)$ is generated by a regular sequence of length $\ell$, the Eagon-Northcott complex (see \cite[Example~3.4]{HerzogWelker2011}) gives $\beta_{i-1}(A^k S) = \beta_i(S_x / A^k) = \binom{k + \ell - 1}{\ell - i}\binom{k - 2 + i}{i - 1}$ for $1 \le i \le \ell$ and $0$ for $i > \ell$. By the K\"unneth formula, $S_x / J_0$ is a complete intersection defined by a regular sequence of length $\ell$ with Betti numbers $\beta_r(S_x / J_0) = \binom{\ell}{r}$ and generating polynomial $(1 + s)^\ell$, while $\nn = (z_1, \dots, z_m)$ has Betti numbers $\beta_r(\nn) = \beta_{r+1}(S_z / \nn) = \binom{m}{r + 1}$ and generating polynomial $((1 + s)^m - 1)/s$. Multiplying gives
 \[
 \sum_{i=1}^{n} \beta_{i-1}\!\big((S_x / J_0) \otimes_K \nn\big) s^{i-1} = (1 + s)^\ell \cdot \frac{(1 + s)^m - 1}{s} = \frac{(1 + s)^n - (1 + s)^\ell}{s},
 \]
@@ -330,7 +330,7 @@ Here $\operatorname{Im}(t_r) = 0$ if and only if $2r = m + 1$, which occurs once
 
 \begin{example}
 \label{ex:I21_I22}
-At the minimal ambient dimension $n = 3$ ($\ell = 2, m = 1$), the three-generator ideal $I_{2, 1} = (x^2, y^2, x y z) \subset K[x, y, z]$ has exact Betti numbers $\beta(S/I_{2,1}^k) = (1, 2k+1, 3k, k)$ for all $k \ge 1$, so $(k_1, k_2, k_3) = (2, 3, 1)$ and $k_2/k_1 = 3/2 < 2$, $k_3/k_1 = 1/2 < 1$. At $n = 4$ ($\ell = 2, m = 2$), the four-generator ideal $I_{2, 2} = (x^2, y^2, x y z, x y w) \subset K[x, y, z, w]$ has $\beta(S/I_{2,2}^k) = (1, 3k+1, 6k, 4k, k)$ for all $k \ge 1$, giving $(k_1, k_2, k_3, k_4) = (3, 6, 4, 1)$, $k_i/k_1 = (1, 2, 4/3, 1/3) < (1, 3, 3, 1)$ for $i = 2, 3, 4$, and $P_{I_{2,2}}(t) = (t + 1)(3t^2 + 3t + 1)$ with complex conjugate roots $(-3 \pm \sqrt{-3})/6$.
+At the minimal ambient dimension $n = 3$ ($\ell = 2, m = 1$), the three-generator ideal $I_{2, 1} = (x^2, y^2, x y z) \subset K[x, y, z]$ has exact Betti numbers $\beta(S/I_{2,1}^k) = (1, 2k+1, 3k, k)$ for all $k \ge 1$, so $(k_1, k_2, k_3) = (2, 3, 1)$ and $k_2/k_1 = 3/2 < 2$, $k_3/k_1 = 1/2 < 1$. At $n = 4$ ($\ell = 2, m = 2$), the four-generator ideal $I_{2, 2} = (x^2, y^2, x y z, x y w) \subset K[x, y, z, w]$ has $\beta(S/I_{2,2}^k) = (1, 3k+1, 6k, 4k, k)$ for all $k \ge 1$, giving $(k_1, k_2, k_3, k_4) = (3, 6, 4, 1)$, strict violations $k_2/k_1 = 2 < 3$, $k_3/k_1 = 4/3 < 3$, and $k_4/k_1 = 1/3 < 1$, and $P_{I_{2,2}}(t) = (t + 1)(3t^2 + 3t + 1)$ with complex conjugate roots $(-3 \pm \sqrt{-3})/6$.
 \end{example}
 
 \section{Universal Disproof at Full Analytic Spread \texorpdfstring{$\ell = n$ ($\mm$-Primary Ideals)}{l = n (m-Primary Ideals)}}
@@ -368,7 +368,7 @@ Herzog-Welker Conjecture~1.4 fails strictly at every homological degree $2 \le i
 \label{eq:Q_n}
 Q_n(t) = (1 + t)^{n - 1} + 2(1 + t)^{n - 2} - t^{n - 1} = \sum_{j=0}^{n-2} a_j t^{n - 2 - j}.
 \end{equation}
-For every $n \ge 4$, the top three coefficients $a_0 = n + 1$, $a_1 = \frac{(n-2)(n+3)}{2}$, and $a_2 = \frac{(n-2)(n-3)(n+5)}{6}$ satisfy the exact Newton defect identity
+For every $n \ge 4$, the top three coefficients $a_0 = n + 1$, $a_1 = \frac{(n-2)(n+3)}{2}$, and $a_2 = \frac{(n-2)(n-3)(n+5)}{6}$ satisfy the exact negative Newton quantity identity
 \begin{equation}
 \label{eq:newton_defect}
 (n - 3) a_1^2 - 2(n - 2) a_0 a_2 = -\frac{(n - 3)(n - 2)^2 (n - 1)(n + 7)}{12} < 0.
@@ -413,9 +413,9 @@ In particular, $\beta_0(\mm/J_2) = n$, and for $j \ge 1$ we have $\beta_j(\mm/J_
 \end{cases}
 \end{equation}
 
-\emph{Case 2: $\mathbf{m} = 4\mathbf{b} \in (4\ZZ_{\ge 0})^n$.} By Miller-Sturmfels \cite[Theorem~1.34]{MillerSturmfels2005}, for any monomial ideal $L$ and any multidegree $\mathbf{m}$, $\beta_{i, \mathbf{m}}(S/L) = \dim_K \widetilde{H}_{i-2}(K^{\mathbf{m}}(L); K)$, where $K^{\mathbf{m}}(L) = \{F \subseteq \{1, \dots, n\} : \mathbf{x}^{\mathbf{m}} / \prod_{j \in F} x_j \in L\}$ is the upper Koszul simplicial complex. Write $U := \supp(\mathbf{b}) = \{j : b_j \ge 1\}$ and $r := |\mathbf{b}| - k + 1$.
+\emph{Case 2: $\mathbf{m} = 4\mathbf{b} \in (4\ZZ_{\ge 0})^n$.} By Miller-Sturmfels \cite[Theorem~1.34]{MillerSturmfels2005}, for any monomial ideal $L$ and any multidegree $\mathbf{m}$, $\beta_{i, \mathbf{m}}(S/L) = \dim_K \widetilde{H}_{i-2}(K^{\mathbf{m}}(L); K)$, where $K^{\mathbf{m}}(L) = \{F \subseteq \{1, \dots, n\} : \mathbf{x}^{\mathbf{m}} / \prod_{j \in F} x_j \in L\}$ is the upper Koszul simplicial complex. Here $\widetilde{H}_\bullet(-; K)$ denotes augmented reduced simplicial homology, under which the void complex $\emptyset$ has $\widetilde{H}_\bullet(\emptyset; K) = 0$ whereas the complex $\{\emptyset\}$ containing only the empty face has $\widetilde{H}_{-1}(\{\emptyset\}; K) = K$ and $\widetilde{H}_j(\{\emptyset\}; K) = 0$ for $j \ne -1$. Write $U := \supp(\mathbf{b}) = \{j : b_j \ge 1\}$ and $r := |\mathbf{b}| - k + 1$.
 \begin{itemize}
-\item For $A^k$, a subset $F \subseteq \{1, \dots, n\}$ lies in $K^{4\mathbf{b}}(A^k)$ if and only if $F \subseteq U$ and $|\mathbf{b}| - |F| \ge k$, i.e., $|F| \le r - 1$. Thus $K^{4\mathbf{b}}(A^k)$ is empty if $r \le 0$, equals $\Delta_U$ if $r \ge |U| + 1$, and equals the $(r - 2)$-skeleton $\sk_{r-2}(\Delta_U)$ if $1 \le r \le |U|$. In the last range, $\widetilde{H}_j(\sk_{r-2}(\Delta_U); K)$ is nonzero only at $j = r - 2$, of dimension $\binom{|U| - 1}{r - 1}$.
+\item For $A^k$, a subset $F \subseteq \{1, \dots, n\}$ lies in $K^{4\mathbf{b}}(A^k)$ if and only if $F \subseteq U$ and $|\mathbf{b}| - |F| \ge k$, i.e., $|F| \le r - 1$. Thus $K^{4\mathbf{b}}(A^k)$ is the void complex $\emptyset$ if $r \le 0$, equals $\Delta_U$ if $r \ge |U| + 1$, and equals the $(r - 2)$-skeleton $\sk_{r-2}(\Delta_U)$ (equal to $\{\emptyset\}$ when $r = 1$) if $1 \le r \le |U|$. In the last range, $\widetilde{H}_j(\sk_{r-2}(\Delta_U); K)$ is nonzero only at $j = r - 2$, of dimension $\binom{|U| - 1}{r - 1}$.
 \item For $M_n^k = A^k + x_1^2 x_2^2 \mm A^{k-1}$, if $b_1 = 0$ or $b_2 = 0$, no monomial of $x_1^2 x_2^2 \mm A^{k-1}$ divides $\mathbf{x}^{4\mathbf{b}}/\mathbf{x}_F$, so $K^{4\mathbf{b}}(M_n^k) = K^{4\mathbf{b}}(A^k)$. Suppose now that $b_1 \ge 1$ and $b_2 \ge 1$ (so $\{1, 2\} \subseteq U$). For any $F \subseteq U$, the quotient $\mathbf{x}^{4\mathbf{b}} / \mathbf{x}_F$ has $x_1$-exponent $4b_1 - \mathbf{1}_{1 \in F} \ge 4(b_1 - 1) + 3$ and $x_2$-exponent $4b_2 - \mathbf{1}_{2 \in F} \ge 4(b_2 - 1) + 3$. After dividing by $x_1^2 x_2^2$, the remaining $x_1$-exponent is at least $4(b_1 - 1) + 1 \ge 1$ (automatically supplying a factor from $\mm$), and the remaining monomial lies in $\mm A^{k-1}$ if and only if
 \[
 (b_1 - 1) + (b_2 - 1) + \sum_{j \in U \setminus \{1, 2\}} \!\left(b_j - \mathbf{1}_{j \in F}\right) \ge k - 1 \iff |F \setminus \{1, 2\}| \le r - 2.
@@ -431,7 +431,7 @@ F \in K^{4\mathbf{b}}(M_n^k) \iff
 Write $K^{4\mathbf{b}}(M_n^k) = K_0 \cup K_1$, where $K_0 = \{F \subseteq U' : |F| \le r - 1\} = \sk_{r-2}(\Delta_{U'})$, $K_1 = \Delta_{\{1, 2\}} * \{G \subseteq U' : |G| \le r - 2\}$, and $K_0 \cap K_1 = \{G \subseteq U' : |G| \le r - 2\}$. Note that $K_1$ is a cone (hence contractible, $\widetilde{H}_\bullet(K_1; K) = 0$).
 \begin{itemize}
 \item If $r \ge s + 2 = |U|$, then $K_1 = \Delta_U$, so $K^{4\mathbf{b}}(M_n^k) = \Delta_U$ is contractible and $\dim_K \widetilde{H}_{r-2} = 0 = \binom{s}{r - 1}$.
-\item If $r = s + 1 = |U| - 1$ (which requires $s \ge 1$), then $K_0 = \Delta_{U'}$ is contractible and $K_0 \cap K_1 = \partial \Delta_{U'}$ is an $(s-2)$-sphere (or $\{\emptyset\}$ when $s = 1$), so the reduced Mayer-Vietoris sequence yields $\widetilde{H}_j(K^{4\mathbf{b}}(M_n^k); K) \cong \widetilde{H}_{j-1}(K_0 \cap K_1; K)$, which is nonzero only at $j = s - 1 = r - 2$ of dimension $1 = \binom{s}{s} = \binom{s}{r - 1}$.
+\item If $r = s + 1 = |U| - 1$ (which requires $s \ge 1$), then $K_0 = \Delta_{U'}$ is contractible and $K_0 \cap K_1 = \partial \Delta_{U'}$ is an $(s-2)$-sphere (equal to $\{\emptyset\}$ when $s = 1$), so the reduced Mayer-Vietoris sequence yields $\widetilde{H}_j(K^{4\mathbf{b}}(M_n^k); K) \cong \widetilde{H}_{j-1}(K_0 \cap K_1; K)$, which is nonzero only at $j = s - 1 = r - 2$ of dimension $1 = \binom{s}{s} = \binom{s}{r - 1}$.
 \item If $2 \le r \le s$, then $K_0 = \sk_{r-2}(\Delta_{U'})$ has reduced homology concentrated in degree $r - 2$ of dimension $\binom{s - 1}{r - 1}$, while $K_0 \cap K_1 = \sk_{r-3}(\Delta_{U'})$ (equal to $\{\emptyset\}$ when $r = 2$) has reduced homology concentrated in degree $r - 3$ of dimension $\binom{s - 1}{r - 2}$. Since $\widetilde{H}_{r-3}(K_0; K) = 0$ and $\widetilde{H}_\bullet(K_1; K) = 0$, the reduced Mayer-Vietoris sequence yields
 \[
 \widetilde{H}_j\!\big(K^{4\mathbf{b}}(M_n^k); K\big) \cong \widetilde{H}_j(K_0; K) \oplus \widetilde{H}_{j-1}(K_0 \cap K_1; K),
@@ -439,7 +439,7 @@ Write $K^{4\mathbf{b}}(M_n^k) = K_0 \cup K_1$, where $K_0 = \{F \subseteq U' : |
 which is nonzero only at $j = r - 2$, of dimension $\binom{s - 1}{r - 1} + \binom{s - 1}{r - 2} = \binom{s}{r - 1} = \binom{|U| - 2}{r - 1}$.
 \end{itemize}
 \end{itemize}
-Hence, across all $\mathbf{b} \in \ZZ_{\ge 0}^n$ and $1 \le i \le n$, passing from $A^k$ to $M_n^k$ leaves $\beta_{i, 4\mathbf{b}}$ unchanged when $i = 1$ or $b_1 b_2 = 0$, and decreases $\beta_{i, 4\mathbf{b}}$ by $\binom{|U| - 1}{i - 1} - \binom{|U| - 2}{i - 1} = \binom{|U| - 2}{i - 2}$ precisely when $i \ge 2$, $b_1 \ge 1$, $b_2 \ge 1$, and $|\mathbf{b}| = k + i - 1$. The sum of $\binom{|\supp(\mathbf{b})| - 2}{i - 2}$ over all such $\mathbf{b}$ counts pairs $(\mathbf{b}, W)$ with $b_1, b_2 \ge 1$, $|\mathbf{b}| = k + i - 1$, and $W \subseteq \supp(\mathbf{b}) \setminus \{1, 2\}$ of size $i - 2$. The bijection $(\mathbf{b}, W) \mapsto (\mathbf{b} - \mathbf{e}_1 - \mathbf{e}_2 - \mathbf{e}_W, W)$ maps these pairs bijectively onto $\{(\mathbf{a}, W) : \mathbf{a} \in \ZZ_{\ge 0}^n, \ |\mathbf{a}| = k - 1, \ W \subseteq \{3, \dots, n\}, \ |W| = i - 2\}$, whose cardinality is $\binom{k + n - 2}{n - 1} \binom{n - 2}{i - 2}$. Therefore Case~2 contributes
+Hence, across all $\mathbf{b} \in \ZZ_{\ge 0}^n$ and $1 \le i \le n$, passing from $A^k$ to $M_n^k$ leaves $\beta_{i, 4\mathbf{b}}$ unchanged when $i = 1$ or $b_1 b_2 = 0$, and subtracts $\binom{|U| - 1}{i - 1} - \binom{|U| - 2}{i - 1} = \binom{|U| - 2}{i - 2}$ whenever $i \ge 2$, $b_1 \ge 1$, $b_2 \ge 1$, and $|\mathbf{b}| = k + i - 1$ (with a strictly positive decrease precisely when in addition $|U| \ge i$, and zero change when $|U| < i$ under our binomial convention). The sum of $\binom{|\supp(\mathbf{b})| - 2}{i - 2}$ over all such $\mathbf{b}$ counts pairs $(\mathbf{b}, W)$ with $b_1, b_2 \ge 1$, $|\mathbf{b}| = k + i - 1$, and $W \subseteq \supp(\mathbf{b}) \setminus \{1, 2\}$ of size $i - 2$. The bijection $(\mathbf{b}, W) \mapsto (\mathbf{b} - \mathbf{e}_1 - \mathbf{e}_2 - \mathbf{e}_W, W)$ maps these pairs bijectively onto $\{(\mathbf{a}, W) : \mathbf{a} \in \ZZ_{\ge 0}^n, \ |\mathbf{a}| = k - 1, \ W \subseteq \{3, \dots, n\}, \ |W| = i - 2\}$, whose cardinality is $\binom{k + n - 2}{n - 1} \binom{n - 2}{i - 2}$. Therefore Case~2 contributes
 \begin{equation}
 \label{eq:M_case2}
 \sum_{\mathbf{b} \in \ZZ_{\ge 0}^n} \beta_{i, 4\mathbf{b}}(S / M_n^k) = \beta_i(S / A^k) - \binom{k + n - 2}{n - 1} \binom{n - 2}{i - 2} \qquad (1 \le i \le n).
@@ -457,7 +457,7 @@ by $\binom{n + 1}{i} = \binom{n}{i} + \binom{n - 1}{i - 1} + \binom{n - 1}{i - 2
 \noindent\textbf{(c)} Using \eqref{eq:k_M_n},
 \begin{align*}
 P_{M_n}(t) &= (n + 1) t^{n - 1} + \sum_{i=2}^{n} \left[\binom{n}{i} + 2\binom{n - 1}{i - 1}\right] t^{n - i} \\
-&= \Big((1 + t)^n - t^n - t^{n - 1}\Big) + 2\Big((1 + t)^{n - 1} - t^{n - 1}\Big) \\
+&= \Big((1 + t)^n - t^n + t^{n - 1}\Big) + 2\Big((1 + t)^{n - 1} - t^{n - 1}\Big) \\
 &= (1 + t)\Big((1 + t)^{n - 1} + 2(1 + t)^{n - 2} - t^{n - 1}\Big) = (1 + t) Q_n(t).
 \end{align*}
 Expanding $Q_n(t) = \sum_{j=0}^{n-2} a_j t^{n - 2 - j}$ gives $a_j = \binom{n - 1}{j + 1} + 2\binom{n - 2}{j}$, so for $n \ge 4$:
@@ -481,7 +481,7 @@ At $n = 3$, the $\mm$-primary ideal $M_3 = (x^4, y^4, z^4, x^3 y^2, x^2 y^3, x^2
 \section{Disproof of Asymptotic Log-Concavity \texorpdfstring{($n \ge 4$)}{(n >= 4)} and Unimodality \texorpdfstring{($n \ge 8$)}{(n >= 8)}}
 \label{sec:L_m_r}
 
-In this section we resolve the remaining two companion questions of Herzog and Welker \cite[Section~3]{HerzogWelker2011} by constructing an explicit two-component fiber cone family $L_{m, r}$ with only $m + 4$ monomial generators in $n = m + 2$ variables.
+In this section we resolve the remaining companion questions of Herzog and Welker \cite[Section~3]{HerzogWelker2011} by constructing an explicit two-component fiber cone family $L_{m, r}$ with $m + 4$ monomial generators in $n = m + 2$ variables. Whereas the six-variable example in \cite[Example~2.4]{HerzogWelker2011} fails asymptotic log-concavity via a degree drop $\Kp = 3 < \apd = 5$, our family achieves failure of asymptotic log-concavity already at the minimal dimension $n = 4$ with $\Kp = \apd = n$ (so log-concavity fails on the leading multiplicities $(k_1, \dots, k_n)$ themselves), and achieves eventual non-unimodality for every $n \ge 8$.
 
 For integers $m \ge 2$ and $r \ge 1$, set $n := m + 2 \ge 4$, $S := K[x, y, z_1, \dots, z_m]$ over an arbitrary field $K$, and define
 \begin{equation}
@@ -498,8 +498,8 @@ Let $K$ be an arbitrary field, $m \ge 2$, $n = m + 2 \ge 4$, and $r \ge 1$. For 
 \label{eq:k_L_m_r}
 k_1(L_{m, r}) = m + 1 + 2r, \qquad k_2(L_{m, r}) = \binom{n}{2} + 2r, \qquad k_i(L_{m, r}) = \binom{n}{i} \quad (3 \le i \le n).
 \end{equation}
-\item[(b)] \textbf{(Failure of asymptotic log-concavity for all $n \ge 4$.)} For every $n \ge 4$ and every integer $r \ge 1$ satisfying $2r > \binom{n}{3}^2 / \binom{n}{4} - \binom{n}{2}$, we have $k_3(L_{n-2, r})^2 < k_2(L_{n-2, r}) k_4(L_{n-2, r})$, and hence the Betti sequence $\beta_0(S/L_{n-2, r}^k), \dots, \beta_n(S/L_{n-2, r}^k)$ fails to be log-concave for all $k \gg 0$. In particular, at $n = 4$ and $r = 6$, $(k_1, k_2, k_3, k_4) = (15, 18, 4, 1)$ satisfies $k_3^2 = 16 < 18 = k_2 k_4$.
-\item[(c)] \textbf{(Failure of asymptotic unimodality for all $n \ge 8$.)} For every $n \ge 8$ and every integer $r \ge 1$ satisfying $2r > \binom{n}{3} - \binom{n}{2}$, we have $k_2(L_{n-2, r}) > k_3(L_{n-2, r}) < k_4(L_{n-2, r})$, and hence the Betti sequence $\beta_0(S/L_{n-2, r}^k), \dots, \beta_n(S/L_{n-2, r}^k)$ is strictly bimodal (non-unimodal) for all $k \gg 0$. In particular, at $n = 8$ and $r = 15$, the $10$-generator monomial ideal $L_{6, 15}$ has $(k_1, \dots, k_8) = (37, 58, 56, 70, 56, 28, 8, 1)$ with $k_2 = 58 > k_3 = 56 < k_4 = 70$.
+\item[(b)] \textbf{(Failure of asymptotic log-concavity for all $n \ge 4$.)} For every $n \ge 4$ and every integer $r \ge 1$ satisfying $2r > \binom{n}{3}^2 / \binom{n}{4} - \binom{n}{2}$, we have $k_3(L_{n-2, r})^2 < k_2(L_{n-2, r}) k_4(L_{n-2, r})$, and hence the Betti sequence $\beta_0(S/L_{n-2, r}^k), \dots, \beta_n(S/L_{n-2, r}^k)$ fails to be log-concave for all $k \gg 0$. In particular, at the minimal ambient dimension $n = 4$ with $r = 6$, $(k_1, k_2, k_3, k_4) = (15, 18, 4, 1)$ satisfies $k_3^2 = 16 < 18 = k_2 k_4$.
+\item[(c)] \textbf{(Failure of asymptotic unimodality for all $n \ge 8$.)} For every $n \ge 8$ and every integer $r \ge 1$ satisfying $2r > \binom{n}{3} - \binom{n}{2}$, we have $k_2(L_{n-2, r}) > k_3(L_{n-2, r}) < k_4(L_{n-2, r})$, and hence the Betti sequence $\beta_0(S/L_{n-2, r}^k), \dots, \beta_n(S/L_{n-2, r}^k)$ is non-unimodal for all $k \gg 0$. Specifically, $(k_1, \dots, k_n)$ has two strict local maxima (at $i = 2$ and $i = n/2$) when $n \ge 8$ is even, and a strict local maximum at $i = 2$ separated by the valley $k_3$ from a two-term maximum plateau $k_{(n-1)/2} = k_{(n+1)/2} = \binom{n}{(n-1)/2}$ when $n \ge 9$ is odd. In particular, at $n = 8$ and $r = 15$, the $10$-generator monomial ideal $L_{6, 15}$ has $(k_1, \dots, k_8) = (37, 58, 56, 70, 56, 28, 8, 1)$ with $k_2 = 58 > k_3 = 56 < k_4 = 70$.
 \end{enumerate}
 \end{theorem}
 
@@ -519,8 +519,8 @@ From \eqref{eq:L_rel1}, every $\overline{w}_j$ satisfies $\overline{w}_j^2 = 0$ 
 
 We identify both quotients explicitly via weight-graded projections:
 \begin{enumerate}
-\item Under the weight $\nu_1(x) = \nu_1(y) = \nu_1(z_j) = 1$, the generators of $L_{m, r}$ satisfy $\nu_1(x^{4r+4}) = \nu_1(x^{4r}y^4) = 4r + 4$, whereas $\nu_1(x^{4r-2}y^8) = 4r + 6$, $\nu_1(y^{8r+4}) = 8r + 4$, and $\nu_1(x^{4r+2}y^2 z_j) = 4r + 5$ are all strictly larger. Taking the $\nu_1$-initial projection on each $t$-graded component defines a surjective $K$-algebra homomorphism $\pi_1 : R \twoheadrightarrow K[u_0, u_1]$ sending $\mm, u_2, u_3, w_1, \dots, w_m$ to $0$ and fixing $u_0, u_1$. Since the composite $K[u_0, u_1] \hookrightarrow R \twoheadrightarrow F(L_{m, r}) / (\overline{u}_2, \overline{u}_3, \overline{w}_1, \dots, \overline{w}_m) \xrightarrow{\overline{\pi}_1} K[u_0, u_1]$ is the identity and the middle map is surjective, we obtain an isomorphism $R / P_1 \cong K[u_0, u_1]$ for the prime ideal $P_1 := \ker(\pi_1)$. Since the exponent vectors $(4r+4, 0, 1)$ and $(4r, 4, 1)$ are linearly independent over $\QQ$, $K[u_0, u_1]$ is a polynomial ring in two variables, so $\dim(R/P_1) = 2$ and $e(R/P_1) = 1$.
-\item Under the weight $\nu_2(x) = 2$, $\nu_2(y) = 1$, $\nu_2(z_j) = 1$, the generators satisfy $\nu_2(x^{4r}y^4) = \nu_2(x^{4r-2}y^8) = \nu_2(y^{8r+4}) = 8r + 4$, whereas $\nu_2(x^{4r+4}) = 8r + 8$ and $\nu_2(x^{4r+2}y^2 z_j) = 8r + 7$ are strictly larger. Thus the $\nu_2$-initial projection defines a surjective $K$-algebra homomorphism $\pi_2 : R \twoheadrightarrow D_r := K[u_1, u_2, u_3]$ sending $\mm, u_0, w_1, \dots, w_m$ to $0$ and fixing $u_1, u_2, u_3$. By the same retraction argument, $P_2 := \ker(\pi_2)$ is a prime ideal with $R / P_2 \cong D_r$. Setting $s := x^2$ and $v := y^4$, the factor $y^4 t$ cancels across every degree, yielding a graded isomorphism $D_r \cong K[s^{2r}, s^{2r-1} v, v^{2r}]$. In degree $k$, the monomial basis of $D_r$ is $\{s^{2rk - q} v^q\}$ where $q \in \{0, 1, \dots, 2rk\}$ is a sum of $k$ elements from $\{0, 1, 2r\}$. Writing $q = 2r c + a$ with $0 \le a \le 2r - 1$ and $0 \le c \le k$, such a representation exists if and only if $c + a \le k$. For $k \ge 2r - 1$, the non-representable values $q \in \{0, \dots, 2rk\}$ are those with $c \le k - 1$ and $c + a > k$; setting $b := k - 1 - c \ge 0$, the condition $a \ge b + 2$ with $a \le 2r - 1$ gives exactly $\sum_{b=0}^{2r-3} (2r - 2 - b) = \binom{2r - 1}{2}$ missing values, independent of $k$. Hence $\dim_K (D_r)_k = 2r k + 1 - \binom{2r - 1}{2}$ for all $k \ge 2r - 1$, proving $\dim(R/P_2) = 2$ and $e(R/P_2) = 2r$.
+\item Under the weight $\nu_1(x) = \nu_1(y) = \nu_1(z_j) = 1$, the generators of $L_{m, r}$ satisfy $\nu_1(x^{4r+4}) = \nu_1(x^{4r}y^4) = 4r + 4$, whereas $\nu_1(x^{4r-2}y^8) = 4r + 6$, $\nu_1(y^{8r+4}) = 8r + 4$, and $\nu_1(x^{4r+2}y^2 z_j) = 4r + 5$ are all strictly larger. Projecting onto the minimum $\nu_1$-weight component in each $t$-degree defines a surjective $K$-algebra homomorphism $\pi_1 : R \twoheadrightarrow K[u_0, u_1]$ sending $\mm, u_2, u_3, w_1, \dots, w_m$ to $0$ and fixing $u_0, u_1$. Since the composite $K[u_0, u_1] \hookrightarrow R \twoheadrightarrow F(L_{m, r}) / (\overline{u}_2, \overline{u}_3, \overline{w}_1, \dots, \overline{w}_m) \xrightarrow{\overline{\pi}_1} K[u_0, u_1]$ is the identity and the middle map is surjective, we obtain an isomorphism $R / P_1 \cong K[u_0, u_1]$ for the prime ideal $P_1 := \ker(\pi_1)$. Since the exponent vectors $(4r+4, 0, 1)$ and $(4r, 4, 1)$ are linearly independent over $\QQ$, $K[u_0, u_1]$ is a polynomial ring in two variables, so $\dim(R/P_1) = 2$ and $e(R/P_1) = 1$.
+\item Under the weight $\nu_2(x) = 2$, $\nu_2(y) = 1$, $\nu_2(z_j) = 1$, the generators satisfy $\nu_2(x^{4r}y^4) = \nu_2(x^{4r-2}y^8) = \nu_2(y^{8r+4}) = 8r + 4$, whereas $\nu_2(x^{4r+4}) = 8r + 8$ and $\nu_2(x^{4r+2}y^2 z_j) = 8r + 7$ are strictly larger. Thus projecting onto the minimum $\nu_2$-weight component in each $t$-degree defines a surjective $K$-algebra homomorphism $\pi_2 : R \twoheadrightarrow D_r := K[u_1, u_2, u_3]$ sending $\mm, u_0, w_1, \dots, w_m$ to $0$ and fixing $u_1, u_2, u_3$. By the same retraction argument, $P_2 := \ker(\pi_2)$ is a prime ideal with $R / P_2 \cong D_r$. Setting $s := x^2$ and $v := y^4$, the factor $y^4 t$ cancels across every degree, yielding a graded isomorphism $D_r \cong K[s^{2r}, s^{2r-1} v, v^{2r}]$. In degree $k$, the monomial basis of $D_r$ is $\{s^{2rk - q} v^q\}$ where $q \in \{0, 1, \dots, 2rk\}$ is a sum of $k$ elements from $\{0, 1, 2r\}$. Writing $q = 2r c + a$ with $0 \le a \le 2r - 1$ and $0 \le c \le k$, such a representation exists if and only if $c + a \le k$. For $k \ge 2r - 1$, the non-representable values $q \in \{0, \dots, 2rk\}$ are those with $c \le k - 1$ and $c + a > k$; setting $b := k - 1 - c \ge 0$, the condition $a \ge b + 2$ with $a \le 2r - 1$ gives exactly $\sum_{b=0}^{2r-3} (2r - 2 - b) = \binom{2r - 1}{2}$ missing values, independent of $k$. Hence $\dim_K (D_r)_k = 2r k + 1 - \binom{2r - 1}{2}$ for all $k \ge 2r - 1$, proving $\dim(R/P_2) = 2$ and $e(R/P_2) = 2r$.
 \end{enumerate}
 Since $P_1$ and $P_2$ are incomparable (as $u_0 \in P_2 \setminus P_1$ and $u_2 \in P_1 \setminus P_2$) and every prime of $F(L_{m, r})$ contains either $\overline{P}_1$ or $\overline{P}_2$, we conclude that $\Minh(\mm R) = \{P_1, P_2\}$ and $\ell(L_{m, r}) = 2$.
 
@@ -531,7 +531,11 @@ We now compute the local Koszul homology lengths $\lambda_i(P_\alpha) := \length
 \lambda_i(P_1) = k_i(I_{2, m}^{(2)}) = k_i(I_{2, m}) = \binom{n}{i} - \binom{1}{i} \qquad (1 \le i \le n).
 \]
 
-\emph{Localization at $P_2$.} Let $J_2 := (x^{4r} y^4, x^{4r-2} y^8, y^{8r+4}) \subset S$ and $Q_2 := P_2 \cap R(J_2)$. Since $u_2 \in R(J_2) \setminus Q_2$, identities \eqref{eq:L_rel2} and \eqref{eq:L_rel4} give $u_0 = x^2 u_1^2 u_2^{-1} \in R(J_2)_{Q_2}$ and $w_j = y^2 z_j u_1^2 u_2^{-1} \in R(J_2)_{Q_2}$ for all $1 \le j \le m$. By the same localization argument, $R_{P_2} = R(J_2)_{Q_2}$. Write $J_2 = J_2' S$ where $J_2' = (x^{4r} y^4, x^{4r-2} y^8, y^{8r+4}) \subset S_{xy} := K[x, y]$. Then $R(J_2) = R(J_2')[z_1, \dots, z_m]$. Since $J_2'$ is $\nu_2$-homogeneous of degree $8r + 4$, its fiber cone is the domain $D_r$, so $Q_2' := (x, y) R(J_2')$ is prime and $Q_2 = Q_2' R(J_2) + (z_1, \dots, z_m) R(J_2) = \mm R(J_2)$. Thus $z_1, \dots, z_m$ form a regular sequence on $R(J_2)_{Q_2}$ with quotient $T' := R(J_2')_{Q_2'}$, so $H_j(x, y, z_1, \dots, z_m; R_{P_2}) \cong H_j(x, y; T')$ for all $j \ge 0$. Because $T'$ is a one-dimensional local domain with maximal ideal $(x, y) T'$, we have $\length_{T'}(H_0(x, y; T')) = 1$, $H_j(x, y; T') = 0$ for all $j \ge 2$ (as $H_2(x, y; T') = (0 :_{T'} (x, y)) = 0$ in a domain), and vanishing of the Koszul Euler characteristic yields $\length_{T'}(H_1(x, y; T')) = 1$. Hence
+\emph{Localization at $P_2$.} Let $J_2 := (x^{4r} y^4, x^{4r-2} y^8, y^{8r+4}) \subset S$ and $Q_2 := P_2 \cap R(J_2)$. Since $u_2 \in R(J_2) \setminus Q_2$, identities \eqref{eq:L_rel2} and \eqref{eq:L_rel4} give $u_0 = x^2 u_1^2 u_2^{-1} \in R(J_2)_{Q_2}$ and $w_j = y^2 z_j u_1^2 u_2^{-1} \in R(J_2)_{Q_2}$ for all $1 \le j \le m$. By the same localization argument, $R_{P_2} = R(J_2)_{Q_2}$. Write $J_2 = J_2' S$ where $J_2' = (x^{4r} y^4, x^{4r-2} y^8, y^{8r+4}) \subset S_{xy} := K[x, y]$. Then $R(J_2) = R(J_2')[z_1, \dots, z_m]$. Since $J_2'$ is $\nu_2$-homogeneous of degree $8r + 4$, its fiber cone is the domain $D_r$, so $Q_2' := (x, y) R(J_2')$ is prime and $Q_2 = Q_2' R(J_2) + (z_1, \dots, z_m) R(J_2) = \mm R(J_2)$. Thus $z_1, \dots, z_m$ form a regular sequence on $R(J_2)_{Q_2}$ with quotient $T' := R(J_2')_{Q_2'}$, so $H_j(x, y, z_1, \dots, z_m; R_{P_2}) \cong H_j(x, y; T')$ for all $j \ge 0$. Because $T'$ is a one-dimensional local domain with maximal ideal $(x, y) T'$, we have $\length_{T'}(H_0(x, y; T')) = 1$ and $H_j(x, y; T') = 0$ for all $j \ge 2$ (as $H_2(x, y; T') = (0 :_{T'} (x, y)) = 0$ in a domain). Furthermore, since $x \ne 0$ is a non-zerodivisor on the one-dimensional local domain $T'$, the quotient $T'/x T'$ has finite length over $T'$, and $H_j(x, y; T') \cong H_j(y; T'/x T')$ for all $j \ge 0$. The exact sequence
+\[
+0 \longrightarrow H_1(y; T'/x T') \longrightarrow T'/x T' \xrightarrow{\;\cdot y\;} T'/x T' \longrightarrow H_0(y; T'/x T') \longrightarrow 0
+\]
+of finite-length $T'$-modules immediately gives $\length_{T'}(H_1(x, y; T')) = \length_{T'}(H_0(x, y; T')) = 1$. Hence
 \[
 \lambda_1(P_2) = 1, \qquad \lambda_2(P_2) = 1, \qquad \lambda_i(P_2) = 0 \quad (3 \le i \le n).
 \]
@@ -546,17 +550,17 @@ Substituting $e(R/P_1) = 1$, $e(R/P_2) = 2r$, and $\lambda_i(P_1), \lambda_i(P_2
 When $n \ge 4$, $\binom{n}{4} \ge 1$, so choosing $2r > \binom{n}{3}^2 / \binom{n}{4} - \binom{n}{2}$ makes $k_3^2 - k_2 k_4 < 0$, forcing $\beta_3^2 < \beta_2 \beta_4$ for all $k \gg 0$. At $n = 4, r = 6$, we obtain $(k_1, k_2, k_3, k_4) = (15, 18, 4, 1)$ and $k_3^2 - k_2 k_4 = 16 - 18 = -2 < 0$.
 
 \medskip
-\noindent\textbf{(c)} For $n \ge 8$, the identity $4 \binom{n}{4} = (n - 3) \binom{n}{3}$ gives $\binom{n}{4} > \binom{n}{3}$ since $n - 3 \ge 5 > 4$. Choosing $2r > \binom{n}{3} - \binom{n}{2}$ ensures $k_2 = \binom{n}{2} + 2r > \binom{n}{3} = k_3 < \binom{n}{4} = k_4$. Because $\beta_i(S/L_{n-2, r}^k) = k_i k + O(1)$ for $1 \le i \le n$, we obtain $\beta_2(S/L_{n-2, r}^k) > \beta_3(S/L_{n-2, r}^k) < \beta_4(S/L_{n-2, r}^k)$ for all $k \gg 0$, so the Betti sequence is strictly bimodal (hence non-unimodal). At $n = 8, r = 15$, $L_{6, 15}$ has $10$ generators and $(k_1, \dots, k_8) = (37, 58, 56, 70, 56, 28, 8, 1)$, with $k_2 = 58 > k_3 = 56 < k_4 = 70$.
+\noindent\textbf{(c)} For $n \ge 8$, the identity $4 \binom{n}{4} = (n - 3) \binom{n}{3}$ gives $\binom{n}{4} > \binom{n}{3}$ since $n - 3 \ge 5 > 4$. Choosing $2r > \binom{n}{3} - \binom{n}{2}$ ensures $k_2 = \binom{n}{2} + 2r > \binom{n}{3} = k_3 < \binom{n}{4} = k_4$. Because $\beta_i(S/L_{n-2, r}^k) = k_i k + O(1)$ for $1 \le i \le n$, we obtain $\beta_2(S/L_{n-2, r}^k) > \beta_3(S/L_{n-2, r}^k) < \beta_4(S/L_{n-2, r}^k)$ for all $k \gg 0$, so the Betti sequence is non-unimodal. For $i \ge 3$ we have $k_i = \binom{n}{i}$, which peaks uniquely at $i = n/2$ when $n$ is even and forms a two-term maximum plateau at $i \in \{(n-1)/2, (n+1)/2\}$ when $n$ is odd. At $n = 8, r = 15$, $L_{6, 15}$ has $10$ generators and $(k_1, \dots, k_8) = (37, 58, 56, 70, 56, 28, 8, 1)$, with $k_2 = 58 > k_3 = 56 < k_4 = 70$.
 \end{proof}
 
 \section{Computational Tables, Root Loci, and Verification Summary}
 \label{sec:computation}
 
-Table~\ref{tab:featured} compiles the exact leading multiplicities, asymptotic Betti ratios, and root/shape diagnostics for our featured ideals across Theorems~\ref{thm:I_ell_m}, \ref{thm:M_n}, and~\ref{thm:L_m_r}, all verified against exact Hochster homology over $\QQ$ (and over $\mathbb{F}_2, \mathbb{F}_3, \mathbb{F}_5$ for characteristic invariance) in \texttt{verify/verify\_zero\_float.py} and \texttt{tests/test\_suite.py}, and to 65-digit precision in \texttt{verify/hp\_check.py}. Figure~\ref{fig:roots_ratios} illustrates the non-real complex root loci of $P_{I_{2,m}}(t)$ and $P_{M_n}(t)$ alongside the violation of the Herzog-Welker lower bound at $n = 4$.
+Table~\ref{tab:featured} compiles the exact leading multiplicities, asymptotic Betti ratios, and root/shape diagnostics for ten featured ideals across Theorems~\ref{thm:I_ell_m}, \ref{thm:M_n}, and~\ref{thm:L_m_r}. Characteristic independence is proved analytically in Theorems~\ref{thm:I_ell_m} to~\ref{thm:L_m_r}; as an independent sanity check, \texttt{verify/verify\_zero\_float.py} verifies exact finite-power Hochster homology over $\QQ$ for $I_{2,1}, I_{2,2}, I_{2,3}, I_{3,1}, I_{3,2}, M_3, M_4, M_5$ (matching the all-$k$ closed-form Betti formulas) and for $L_{2,1}, L_{2,2}$ plus the Hilbert function of $D_r$ ($r = 1, \dots, 8$), while \texttt{tests/test\_suite.py} checks agreement across $\mathbb{F}_2, \mathbb{F}_3, \mathbb{F}_5$, and $\QQ$ on selected powers ($I_{2,1}^3, I_{2,2}^2, M_3^2, L_{2,1}^3$). For the seven non-real-rooted rows ($I_{2,2}, I_{2,3}, I_{3,2}, M_4, M_5, L_{2,6}, L_{6,15}$), the complex root counts and residuals ($< 10^{-45}$) of $P_I(t)$ are additionally checked to 65-digit precision in \texttt{verify/hp\_check.py}; for the three real-rooted rows ($I_{2,1}, I_{3,1}, M_3$), the count $0$ follows directly from Theorems~\ref{thm:associativity_and_positive}(d) and~\ref{thm:I_ell_m}(c). Figure~\ref{fig:roots_ratios} illustrates the non-real complex root loci of $P_{I_{2,m}}(t)$ and $P_{M_n}(t)$ alongside the violation of the Herzog-Welker lower bound at $n = 4$.
 
 \begin{table}[htbp]
 \centering
-\caption{Featured counterexamples to Herzog-Welker Conjecture~1.4 and its three companion questions. All entries are exact rational numbers verified against \texttt{verify/results\_exact.json} and \texttt{verify/results\_hp.json}.}
+\caption{Featured counterexamples to Herzog-Welker Conjecture~1.4 and its three companion questions. All $(k_1, \dots, k_{\Kp})$ and ratio entries match \texttt{verify/results\_exact.json}; the seven nonzero non-real root counts match 65-digit \texttt{mpmath} roots in \texttt{verify/results\_hp.json}, while the three zero counts follow from Theorems~\ref{thm:associativity_and_positive}(d) and~\ref{thm:I_ell_m}(c).}
 \label{tab:featured}
 \footnotesize
 \setlength{\tabcolsep}{4pt}
@@ -565,15 +569,15 @@ Table~\ref{tab:featured} compiles the exact leading multiplicities, asymptotic B
 Ideal $I$ & $(n, \ell, \Kp)$ & $(k_1, \dots, k_{\Kp})$ & $k_{\Kp}/k_1$ vs.\ $1$ & Non-real & Property refuted \\
 \midrule
 $I_{2, 1}$ & $(3, 2, 3)$ & $(2, 3, 1)$ & $1/2 < 1$ & $0$ & Conj.~1.4 (min.\ $n = 3, \ell = 2$) \\
-$I_{2, 2}$ & $(4, 2, 4)$ & $(3, 6, 4, 1)$ & $1/3 < 1$ & $2$ & Conj.~1.4 + real-rootedness ($n = 4$) \\
+$I_{2, 2}$ & $(4, 2, 4)$ & $(3, 6, 4, 1)$ & $1/3 < 1$ & $2$ & Conj.~1.4 + real-rootedness (min.\ $n = 4$) \\
 $I_{2, 3}$ & $(5, 2, 5)$ & $(4, 10, 10, 5, 1)$ & $1/4 < 1$ & $2$ & Conj.~1.4 + real-rootedness ($n = 5$) \\
 $I_{3, 1}$ & $(4, 3, 4)$ & $(2, 5, 4, 1)$ & $1/2 < 1$ & $0$ & Conj.~1.4 ($n = 4, \ell = 3$) \\
 $I_{3, 2}$ & $(5, 3, 5)$ & $(3, 9, 10, 5, 1)$ & $1/3 < 1$ & $2$ & Conj.~1.4 + real-rootedness ($\ell = 3$) \\
-$M_3$ & $(3, 3, 3)$ & $(4, 7, 3)$ & $3/4 < 1$ & $0$ & Conj.~1.4 ($\mm$-primary, $\ell = n = 3$) \\
+$M_3$ & $(3, 3, 3)$ & $(4, 7, 3)$ & $3/4 < 1$ & $0$ & Conj.~1.4 ($\mm$-primary, min.\ $n = \ell = 3$) \\
 $M_4$ & $(4, 4, 4)$ & $(5, 12, 10, 3)$ & $3/5 < 1$ & $2$ & Conj.~1.4 + real-rootedness ($\ell = n = 4$) \\
 $M_5$ & $(5, 5, 5)$ & $(6, 18, 22, 13, 3)$ & $1/2 < 1$ & $2$ & Conj.~1.4 + real-rootedness ($\ell = n = 5$) \\
-$L_{2, 6}$ & $(4, 2, 4)$ & $(15, 18, 4, 1)$ & $1/15 < 1$ & $2$ & Asymp.\ log-concavity ($16 < 18$) \\
-$L_{6, 15}$ & $(8, 2, 8)$ & $(37, 58, 56, 70, 56, 28, 8, 1)$ & $1/37 < 1$ & $6$ & Asymp.\ unimodality ($58 > 56 < 70$) \\
+$L_{2, 6}$ & $(4, 2, 4)$ & $(15, 18, 4, 1)$ & $1/15 < 1$ & $2$ & Asymp.\ log-concavity (min.\ $n = 4$, $16 < 18$) \\
+$L_{6, 15}$ & $(8, 2, 8)$ & $(37, 58, 56, 70, 56, 28, 8, 1)$ & $1/37 < 1$ & $6$ & Asymp.\ unimodality ($n = 8$, $58 > 56 < 70$) \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -588,7 +592,7 @@ $L_{6, 15}$ & $(8, 2, 8)$ & $(37, 58, 56, 70, 56, 28, 8, 1)$ & $1/37 < 1$ & $6$ 
 \section{Conclusion}
 \label{sec:conclusion}
 
-We have completely resolved Herzog-Welker Conjecture~1.4 \cite{HerzogWelker2011} and its three companion questions on real-rootedness, asymptotic log-concavity, and asymptotic unimodality of Kodiyalam Betti polynomials across every ambient dimension $n \ge 1$ and every analytic spread $1 \le \ell \le n$. The associativity formula and Koszul depth sensitivity (Theorem~\ref{thm:associativity_and_positive}) establish the sharp positive thresholds ($n \le 2$ or $\ell = 1$ for Conjecture~1.4 in general; $\Kp(I) \le 4$ when $F(I)$ is a domain without Cohen-Macaulay hypotheses; and $n \le 3$ for real-rootedness and asymptotic log-concavity/unimodality), while the explicit monomial families $I_{\ell, m}$ (Theorem~\ref{thm:I_ell_m}), $M_n$ (Theorem~\ref{thm:M_n}), and $L_{m, r}$ (Theorem~\ref{thm:L_m_r}) demonstrate that every one of these thresholds is sharp and refute all four properties in all dimensions above them over every field $K$.
+We have completely resolved Herzog-Welker Conjecture~1.4 \cite{HerzogWelker2011} across every ambient dimension $n \ge 1$ and every analytic spread $1 \le \ell \le n$, and answered all three companion questions on real-rootedness, asymptotic log-concavity, and asymptotic unimodality negatively over every field $K$. Theorem~\ref{thm:associativity_and_positive} establishes the sharp general ambient-dimension positive thresholds ($n \le 2$ or $\ell = 1$ for Conjecture~1.4; $n \le 3$ for real-rootedness and asymptotic log-concavity/unimodality) and extends \cite[Theorem~1.3]{HerzogWelker2011} to all domain fiber cones with $\Kp(I) \le 4$ without Cohen-Macaulay hypotheses. Theorems~\ref{thm:I_ell_m}, \ref{thm:M_n}, and~\ref{thm:L_m_r} supply explicit characteristic-free monomial families demonstrating that the general ambient-dimension thresholds $n \le 2$ (for Conjecture~1.4) and $n \le 3$ (for real-rootedness and asymptotic log-concavity) are sharp, refuting Conjecture~1.4 for every $n \ge 3$ and $2 \le \ell \le n$, refuting real-rootedness for every $n \ge 4$ with $\ell \in \{2, \dots, n-2\} \cup \{n\}$, refuting asymptotic log-concavity for every $n \ge 4$ ($\ell = 2$, with $\Kp = \apd = n$), and refuting asymptotic unimodality for every $n \ge 8$ ($\ell = 2$).
 
 \appendix
 \section{Reproducibility, Script Coverage, and Lean 4 Formalization}
@@ -610,63 +614,72 @@ Table~\ref{tab:script_coverage} specifies the exact mathematical scope verified 
 \toprule
 Artifact & Exact scope verified \\
 \midrule
-\texttt{verify/verify\_zero\_float.py} & AST zero-float self-audit $(0, 0, 0)$; exact $\QQ$-rank Hochster homology Betti tables for $I_{2,1}$ ($k=1,\dots,6$), $I_{2,2}$ ($k=1,\dots,5$), $I_{2,3}$ ($k=1,\dots,4$), $I_{3,1}$ ($k=1,\dots,4$), $I_{3,2}$ ($k=1,\dots,3$), $M_3$ ($k=1,\dots,5$), $M_4$ ($k=1,\dots,4$), $M_5$ ($k=1,2$), $L_{2,1}$ ($k=1,\dots,5$), $L_{2,2}$ ($k=1,\dots,7$); exact Hilbert function of $D_r$ ($r=1,\dots,8$, $k = 2r-1, \dots, 2r+9$); exact rational sweeps of Theorems~\ref{thm:I_ell_m}, \ref{thm:M_n}, and~\ref{thm:L_m_r} inequalities and localization exponent identities. Outputs \texttt{verify/results\_exact.json}. \\
-\texttt{verify/hp\_check.py} & 65-digit \texttt{mpmath} root finding and polynomial residual checks ($< 10^{-45}$) for $P_{I_{\ell,m}}(t)$ at $(\ell,m) \in \{(2,2),(2,3),(2,4),(2,6),(3,2),(3,3),(4,2)\}$, $P_{M_n}(t)$ at $n \in \{4,5,6,7,8\}$, and $P_{L_{2,6}}(t), P_{L_{6,15}}(t)$. Outputs \texttt{verify/results\_hp.json}. \\
-\texttt{tests/test\_suite.py} & \texttt{pytest -v -W error}: AST audit, JSON artifact consistency, characteristic invariance via exact Hochster homology over $\mathbb{F}_2, \mathbb{F}_3, \mathbb{F}_5, \QQ$, universal inequality checks, and adversarial negative controls ($n=2$ reducible fiber cone, complete intersection equality, $n=3$ real-rootedness/log-concavity, formula perturbation rejection). \\
-\texttt{scripts/check\_tex\_parity.py} & Parses Table~\ref{tab:featured} directly from \texttt{paper/main.tex} and verifies every numeric cell against \texttt{verify/results\_exact.json} and \texttt{verify/results\_hp.json}. \\
-\texttt{lean/HerzogWelker/Main.lean} & Pure \texttt{Init}-only Lean~4.36.0 (\texttt{-DwarningAsError=true}, zero \texttt{sorry}/\texttt{admit}/\texttt{native\_decide}, all axioms within \{\texttt{propext}, \texttt{Quot.sound}\}) formalizing the universal combinatorial and algebraic inequalities of Theorems~\ref{thm:associativity_and_positive} to~\ref{thm:L_m_r} (see Table~\ref{tab:lean_coverage}). Commutative-algebraic steps (associativity formula, localization isomorphisms, Koszul depth sensitivity, and Mayer-Vietoris homology) are proved analytically in Sections~\ref{sec:associativity} to~\ref{sec:L_m_r}. \\
+\texttt{verify/verify\_zero\_float.py} & AST zero-float self-audit $(0, 0, 0)$; exact $\QQ$-rank Hochster homology Betti tables for $I_{2,1}$ ($k=1,\dots,6$), $I_{2,2}$ ($k=1,\dots,5$), $I_{2,3}$ ($k=1,\dots,4$), $I_{3,1}$ ($k=1,\dots,4$), $I_{3,2}$ ($k=1,\dots,3$), $M_3$ ($k=1,\dots,5$), $M_4$ ($k=1,\dots,4$), $M_5$ ($k=1,2$), $L_{2,1}$ ($k=1,\dots,5$), $L_{2,2}$ ($k=1,\dots,7$); exact Hilbert function of $D_r$ ($r=1,\dots,8$, $k = 2r-1, \dots, 2r+9$); exact rational sweeps of the closed-form inequalities for $I_{\ell, m}$ ($2 \le \ell \le 9, 1 \le m \le 9$), $M_n$ ($3 \le n \le 20$), Newton defect ($4 \le n \le 20$), $L_{2,6}$ and $L_{6,15}$ formulas, and localization exponent identities ($1 \le r \le 20$). Outputs \texttt{verify/results\_exact.json}. \\
+\texttt{verify/hp\_check.py} & 65-digit \texttt{mpmath} root finding and polynomial residual checks ($< 10^{-45}$) for the closed-form limiting polynomials $P_{I_{\ell,m}}(t)$ at $(\ell,m) \in \{(2,2),(2,3),(2,4),(2,6),(3,2),(3,3),(4,2)\}$, $P_{M_n}(t)$ at $n \in \{4,5,6,7,8\}$, and $P_{L_{2,6}}(t), P_{L_{6,15}}(t)$. Outputs \texttt{verify/results\_hp.json}. \\
+\texttt{tests/test\_suite.py} & \texttt{pytest -v -W error}: AST audit, JSON artifact consistency, finite-field Hochster homology checks over $\mathbb{F}_2, \mathbb{F}_3, \mathbb{F}_5$ on $(I_{2,1}^3, I_{2,2}^2, M_3^2, L_{2,1}^3)$, closed-form inequality sweeps, and adversarial negative controls ($n=2$ reducible fiber cone, complete intersection equality, $n=3$ real-rootedness/log-concavity, formula perturbation rejection). \\
+\texttt{scripts/check\_tex\_parity.py} & Parses Table~\ref{tab:featured} directly from \texttt{paper/main.tex} and verifies all 10 rows against \texttt{verify/results\_exact.json} and \texttt{verify/results\_hp.json}, plus prose/branding checks (does not parse Tables~\ref{tab:landscape}, \ref{tab:script_coverage}, or~\ref{tab:lean_coverage}). \\
+\texttt{lean/HerzogWelker/Main.lean} & Pure \texttt{Init}-only Lean~4.36.0 (\texttt{-DwarningAsError=true}, zero \texttt{sorry}/\texttt{admit}/\texttt{native\_decide}, all axioms within \{\texttt{propext}, \texttt{Quot.sound}\}) formalizing the 16 combinatorial and algebraic theorems listed in Table~\ref{tab:lean_coverage}. Commutative-algebraic steps (associativity formula, localization isomorphisms, Koszul depth sensitivity, Hilbert enumeration of $D_r$, complex root parametrization, and Mayer-Vietoris homology) are proved analytically in Sections~\ref{sec:associativity} to~\ref{sec:L_m_r}. \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 \subsection{Lean 4.36.0 Formalization Coverage}
 
-Table~\ref{tab:lean_coverage} lists the exported theorems checked by \texttt{lean/AuditAxioms.lean}. Every theorem compiles cleanly under \texttt{leanprover/lean4:v4.36.0} with \texttt{-DwarningAsError=true} and depends only on standard axioms $\subseteq \{\texttt{propext}, \texttt{Quot.sound}\}$ (zero \texttt{Classical.choice}, zero \texttt{Lean.ofReduceBool}).
+Table~\ref{tab:lean_coverage} lists all 16 exported theorems checked by \texttt{lean/AuditAxioms.lean}. Every theorem compiles under \texttt{leanprover/lean4:v4.36.0} with \texttt{-DwarningAsError=true} and depends only on standard axioms $\subseteq \{\texttt{propext}, \texttt{Quot.sound}\}$ (zero \texttt{Classical.choice}, zero \texttt{Lean.ofReduceBool}).
 
 \begin{table}[htbp]
 \centering
-\caption{Exported Lean~4.36.0 theorems in \texttt{lean/HerzogWelker/Main.lean} and their correspondence to paper results.}
+\caption{Exported Lean~4.36.0 theorems in \texttt{lean/HerzogWelker/Main.lean} with exact hypotheses and correspondence to paper results.}
 \label{tab:lean_coverage}
 \footnotesize
 \setlength{\tabcolsep}{4pt}
-\begin{tabular}{@{} >{\raggedright\arraybackslash}p{6.0cm} >{\raggedright\arraybackslash}p{6.4cm} >{\raggedright\arraybackslash}p{2.9cm} @{}}
+\begin{tabular}{@{} >{\raggedright\arraybackslash}p{5.8cm} >{\raggedright\arraybackslash}p{6.6cm} >{\raggedright\arraybackslash}p{2.9cm} @{}}
 \toprule
-Lean theorem & Statement formalized (all $\forall$-quantified unless witness) & Paper reference \\
+Lean theorem & Exact statement formalized & Paper reference \\
 \midrule
-\texttt{choose\_pascal}, \texttt{choose\_pos\_of\_le}, \texttt{choose\_strict\_mono}, \texttt{choose\_absorption}, \texttt{sumChoose\_hockey\_stick} & Exact binomial identities, monotonicity, absorption, and hockey-stick sum for all $n, k \in \NN$ & Preliminaries; Secs.~\ref{sec:I_ell_m} to~\ref{sec:L_m_r} \\
-\texttt{thm1\_dim3\_real\_rooted\_and\_log\_concave} & $4 k_1 k_3 \le (k_1+k_3)^2$ and $b_1 b_3 < (b_1+b_3-1)^2$ ($\forall b_1 \ge 2, b_3 \ge 1$) & Thm.~\ref{thm:associativity_and_positive}(d) \\
-\texttt{thm1\_domain\_K\_le\_4} & Euler-characteristic + UFD bounds $\beta_j \ge \binom{p}{j}$ for $p \in \{2, 3\}$ & Thm.~\ref{thm:associativity_and_positive}(c) \\
+\texttt{choose\_pascal}, \texttt{choose\_pos\_of\_le}, \texttt{choose\_strict\_mono}, \texttt{choose\_absorption}, \texttt{sumChoose\_hockey\_stick} & Pascal identity ($\forall n, k$); $k \le n \Rightarrow 1 \le \binom{n}{k}$; strict monotonicity ($1 \le b, a < c, b \le c \Rightarrow \binom{a}{b} < \binom{c}{b}$); absorption ($1 \le i \le n \Rightarrow i\binom{n}{i} = n\binom{n-1}{i-1}$); hockey-stick sum ($\forall \text{base}, m, k$) & Preliminaries; Secs.~\ref{sec:I_ell_m} to~\ref{sec:L_m_r} \\
+\texttt{thm1\_dim3\_real\_rooted\_\allowbreak and\_log\_concave} & $4 k_1 k_3 \le (k_1+k_3)^2$ and $b_1 b_3 < (b_1+b_3-1)^2$ ($\forall k_1, k_3, b_1 \ge 2, b_3 \ge 1$) & Thm.~\ref{thm:associativity_and_positive}(d) \\
+\texttt{thm1\_domain\_K\_le\_4} & Arithmetic consequence of Euler characteristic and UFD lower bound $b_1 \ge p$ for $p \in \{2, 3\}$ & Thm.~\ref{thm:associativity_and_positive}(c) \\
 \texttt{thm2\_I\_ell\_m\_strict\_violation} & $\binom{\ell+m}{i} - \binom{\ell-1}{i} < (m+1)\binom{\ell+m-1}{i-1}$ ($\forall \ell \ge 2, m \ge 1, 2 \le i \le \ell+m$) & Thm.~\ref{thm:I_ell_m}(b) \\
-\texttt{thm2\_I\_ell\_m\_top\_and\_first}, \texttt{thm2\_I22\_nonreal\_discriminant} & $k_1 = m+1$, $k_n = 1$ ($\forall \ell \ge 2, m \ge 1$), and $I_{2,2}$ discriminant $3^2 < 12$ & Thm.~\ref{thm:I_ell_m}(b, c), Ex.~\ref{ex:I21_I22} \\
+\texttt{thm2\_I\_ell\_m\_top\_and\_first}, \texttt{thm2\_I22\_nonreal\_discriminant} & $k_1 = m+1$, $k_n = 1$ ($\forall \ell \ge 2, m \ge 1$), and $I_{2,2}$ discriminant $3^2 < 4 \cdot 3 \cdot 1$ & Thm.~\ref{thm:I_ell_m}(b, c), Ex.~\ref{ex:I21_I22} \\
 \texttt{thm3\_M\_n\_pascal\_identity}, \texttt{thm3\_M\_n\_strict\_violation} & $k_i(M_n) = \binom{n}{i} + 2\binom{n-1}{i-1} < (n+1)\binom{n-1}{i-1}$ ($\forall n \ge 3, 2 \le i \le n$) & Thm.~\ref{thm:M_n}(b) \\
 \texttt{thm3\_M\_n\_newton\_nonreal} & Integer Newton defect identity and strict inequality ($\forall n \ge 4$) & Thm.~\ref{thm:M_n}(c) \\
 \texttt{thm4\_L\_m\_r\_localization\_exponents} & All four exact monomial localization exponent identities ($\forall r \ge 1$) & Thm.~\ref{thm:L_m_r}(a), \eqref{eq:L_rel1} to \eqref{eq:L_rel4} \\
-\texttt{thm4\_choose3\_lt\_choose4}, \texttt{thm4\_L\_m\_r\_log\_concavity\_\allowbreak and\_bimodal\_witnesses} & $\binom{n}{3} < \binom{n}{4}$ ($\forall n \ge 8$) plus explicit $L_{2,6}$ and $L_{6,15}$ inequalities & Thm.~\ref{thm:L_m_r}(b, c) \\
+\texttt{thm4\_choose3\_lt\_choose4}, \texttt{thm4\_L\_m\_r\_log\_concavity\_\allowbreak and\_bimodal\_witnesses} & $\binom{n}{3} < \binom{n}{4}$ ($\forall n \ge 8$) plus explicit $L_{2,6}$ ($16 < 18$) and $L_{6,15}$ ($56 < 58$, $56 < 70$) inequalities & Thm.~\ref{thm:L_m_r}(b, c) \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 \subsection{Reproduction Commands}
 
-From the root of the repository (with Python~3.12, \texttt{mpmath}, \texttt{matplotlib}, \texttt{pytest}, Lean~4.36.0 via \texttt{elan}, and \texttt{pdflatex}):
+From the root of the repository, all checks were run using Python~3.12 (with \texttt{mpmath}~$\ge 1.3$, \texttt{matplotlib}~$\ge 3.8$, and \texttt{pytest}~$\ge 8.0$), Lean~4.36.0 via \texttt{elan}, and TeX Live \texttt{pdflatex}:
 \begin{verbatim}
 python3 verify/verify_zero_float.py
 python3 verify/hp_check.py
 pytest -v -W error tests/test_suite.py
-python3 scripts/make_figures.py
 python3 scripts/check_tex_parity.py
 (cd lean && lake build && lake env lean AuditAxioms.lean)
-(cd paper && pdflatex -interaction=nonstopmode main.tex
-  && pdflatex -interaction=nonstopmode main.tex)
 sha256sum --check SHA256SUMS
+python3 scripts/make_figures.py
+(
+  cd paper &&
+  pdflatex -interaction=nonstopmode -halt-on-error main.tex &&
+  pdflatex -interaction=nonstopmode -halt-on-error main.tex
+)
 \end{verbatim}
+The \texttt{sha256sum} verification command above checks all 20 tracked source, JSON, Lean, figure, and PDF files of the archived repository snapshot (note that regenerating PDFs locally with a different \texttt{matplotlib} or TeX version may change embedded PDF metadata bytes).
 
 \begin{thebibliography}{9}
+
+\bibitem{BellSkandera2007}
+J.~Bell and M.~Skandera,
+\emph{Multicomplexes and polynomials with real zeros},
+Discrete Math.\ \textbf{307} (2007), 668-682.
 
 \bibitem{BologniniMacchiaStrazzantiWelker2022}
 D.~Bolognini, A.~Macchia, F.~Strazzanti, and V.~Welker,
 \emph{Powers of monomial ideals with characteristic-dependent Betti numbers},
-Res.\ Math.\ Sci.\ \textbf{9} (2022), Paper No.~38.
+Res.\ Math.\ Sci.\ \textbf{9} (2022), Paper No.~26.
 
 \bibitem{Brodmann1979}
 M.~Brodmann,
@@ -682,12 +695,12 @@ Cambridge University Press, Cambridge, 1998.
 \bibitem{Failla2019}
 G.~Failla,
 \emph{On the degree of the Kodiyalam polynomials of a graded ideal in the polynomial ring},
-Math.\ Notes \textbf{106} (2019), 118-124.
+Math.\ Notes \textbf{106} (2019), 108-112.
 
 \bibitem{FaillaTang2018}
 G.~Failla and Z.~Tang,
 \emph{On the Betti polynomials of certain graded ideals},
-Comm.\ Algebra \textbf{46} (2018), 2875-2883.
+Comm.\ Algebra \textbf{46} (2018), no.~7, 3135-3146.
 
 \bibitem{HerzogWelker2011}
 J.~Herzog and V.~Welker,
