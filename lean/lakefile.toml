@@ -1,0 +1,7 @@
+name = "HerzogWelker"
+version = "0.1.0"
+defaultTargets = ["HerzogWelker"]
+
+[[lean_lib]]
+name = "HerzogWelker"
+moreLeanArgs = ["-DwarningAsError=true"]

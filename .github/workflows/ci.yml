@@ -1,0 +1,53 @@
+name: Verification CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  python-and-checksums:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Python dependencies
+        run: python -m pip install --upgrade pip mpmath pytest
+      - name: Run zero-float exact verification
+        run: python3 verify/verify_zero_float.py
+      - name: Run 65-digit mpmath root verification
+        run: python3 verify/hp_check.py
+      - name: Run pytest suite with warnings as errors
+        run: pytest -v -W error tests/test_suite.py
+      - name: Verify LaTeX table parity and prose checks
+        run: python3 scripts/check_tex_parity.py
+      - name: Verify SHA256SUMS
+        run: sha256sum --check SHA256SUMS
+
+  lean-formalization:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan and Lean 4.36.0
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain leanprover/lean4:v4.36.0
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+      - name: Build Lean library and audit axioms
+        working-directory: lean
+        run: |
+          lake build
+          lake env lean AuditAxioms.lean > axioms.txt
+          cat axioms.txt
+          python3 - << 'PY'
+          import pathlib, re
+          txt = pathlib.Path("axioms.txt").read_text(encoding="utf-8")
+          for banned in ("sorryAx", "Classical.choice", "Lean.ofReduceBool", "Lean.trustCompiler"):
+              assert banned not in txt, f"Banned axiom found: {banned}"
+          main_src = pathlib.Path("HerzogWelker/Main.lean").read_text(encoding="utf-8")
+          for tok in ("sorry", "admit", "native_decide"):
+              assert not re.search(rf"\b{tok}\b", main_src), f"Banned token in Main.lean: {tok}"
+          print("LEAN_AXIOM_AUDIT_PASS")
+          PY

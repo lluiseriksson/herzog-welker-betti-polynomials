@@ -1,0 +1,18 @@
+import HerzogWelker.Main
+
+#print axioms HerzogWelker.choose_pascal
+#print axioms HerzogWelker.choose_pos_of_le
+#print axioms HerzogWelker.choose_strict_mono
+#print axioms HerzogWelker.choose_absorption
+#print axioms HerzogWelker.sumChoose_hockey_stick
+#print axioms HerzogWelker.thm2_I_ell_m_strict_violation
+#print axioms HerzogWelker.thm2_I_ell_m_top_and_first
+#print axioms HerzogWelker.thm2_I22_nonreal_discriminant
+#print axioms HerzogWelker.thm3_M_n_pascal_identity
+#print axioms HerzogWelker.thm3_M_n_strict_violation
+#print axioms HerzogWelker.thm3_M_n_newton_nonreal
+#print axioms HerzogWelker.thm1_dim3_real_rooted_and_log_concave
+#print axioms HerzogWelker.thm1_domain_K_le_4
+#print axioms HerzogWelker.thm4_L_m_r_localization_exponents
+#print axioms HerzogWelker.thm4_choose3_lt_choose4
+#print axioms HerzogWelker.thm4_L_m_r_log_concavity_and_bimodal_witnesses
